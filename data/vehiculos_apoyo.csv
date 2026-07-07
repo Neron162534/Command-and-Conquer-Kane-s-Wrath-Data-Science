@@ -1,0 +1,14 @@
+nombre,faccion,costo,hp_base,tiempo_construccion_s,lugar_fabricacion,dominio,se_despliega_en,velocidad,vision,tier,nivel_aplastamiento,nivel_aplastable,puede_pedir_transporte,armadura_canon_pct,armadura_cohete_pct,armadura_granada_pct,armadura_bala_pct,armadura_sniper_pct,armadura_lateral_pct,armadura_trasera_pct,armadura_raw,notas_raw,GDI_Base,Steel_Talons,ZOCOM,Nod_Base,Black_Hand,Marked_of_Kane,Scrin_Base,Reaper_17,Traveler_59
+MCV,GDI,3500,5000,35,War Factory,terrestre,Construction Yard,40,100,1,1,2,No,100,75,25,25,1,110,150,"GDIMCVArmor (100% Cannon, 75% Rocket, 25% Grenade, 25% Gun, 1% Sniper)
+110% side damage, 150% rear damage
+Production",terrestre/capaz de desplegarse/100 (vision)/40 velocity/crusher 1/crusheable 2,1,1,1,0,0,0,0,0,0
+MCV,Nod,3500,5000,35,War Factory,terrestre,Construction Yard,40,100,1,1,2,No,100,75,25,25,1,100,100,"NODMCVArmor (100% Cannon, 75% Rocket, 25% Grenade, 25% Gun, 1% Sniper)",terrestre/capaz de desplegarse/100 (vision)/40 velocity/crusher 1/crusheable 2,0,0,0,1,1,1,0,0,0
+Drone Platform (MCV),Scrin,3500,5000,35,Gravity Stabilizer (aerodromo Scrin),aereo,Construction Yard (aterriza),40,100,2,0,0,No,100,75,25,25,1,100,100,"Heavy (100% Cannon, 75% Rocket, 25% Grenade, 25% Gun, 1% Sniper)",aereo/capaz de desplegarse(terrestre)/velocidad aerea 40/tier 2,0,0,0,0,0,0,1,1,1
+Surveyor,GDI,1500,2000,15,War Factory,terrestre,Outpost,60,100,1,1,2,Si,100,100,100,75,1,100,100,"GDISurveyorArmor (100% Cañones, 100% Cohetes, 100% Granada, 75% Armas, 1% Francotirador)
+110% daño lateral, 150% daño trasero","-Habilidades
+ Desempacar en el puesto avanzado/velocidad:60/tier1/crusher1/crusheable 2/puede solicitar transporte.",1,1,1,0,0,0,0,0,0
+Emissary,Nod,1500,2000,15,War Factory,terrestre,Outpost,60,100,1,1,2,Si (solo Nod y Marked of Kane),100,100,100,75,1,100,100,"NODEmissaryArmor (100% Cannon, 100% Rocket, 100% Grenade, 75% Gun, 1% Sniper)
+110% side damage, 150% rear damage","-Habilidades
+ Desempacar en el puesto avanzado/velocidad:60/tier1/crusher1/crusheable 2/puede solicitar transporte(solo nod y marked of kane)",0,0,0,1,1,1,0,0,0
+Explorer,Scrin,1500,2000,15,Warp Sphere,terrestre,Outpost,60,100,1,0,2,No,100,100,100,75,1,100,100,"Ligero (100% Cañones, 100% Cohetes, 100% Granadas, 75% Cañón, 1% Francotirador)","-Habilidades
+ Desempacar en el puesto avanzado/velocidad:60/tier1",0,0,0,0,0,0,1,1,1

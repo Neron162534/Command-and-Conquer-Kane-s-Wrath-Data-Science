@@ -1,0 +1,22 @@
+nombre,faccion,costo,hp_base,armadura_tipo,tiempo_construccion_s,energia,prerequisito,habilidades,notas,producido_por,tier,danio_superarma,tipo_danio,cadencia_s,radio,caracteristicas_extra,GDI_Base,Steel_Talons,ZOCOM,Nod_Base,Black_Hand,Marked_of_Kane,Scrin_Base,Reaper_17,Traveler_59
+Growth Accelerator,Scrin,1500,1000,"Light (75% Cannon, 50% Rocket, 100% Grenade, 25% Gun, 1% Sniper)",15,-5,extractor,"
+Aumenta la tasa de crecimiento de nuevos cristales de Tiberio en un 50%",Todo acelerador de crecimiento puede construirse únicamente sobre orificios de campo de tiberio,Drone plattform,1.0,,,,,,0,0,0,0,0,0,1,0,1
+Growth Accelerator,Scrin,1500,1000,"Medium (75% Cannon, 50% Rocket, 100% Grenade, 25% Gun, 1% Sniper",15,-5,extractor,"Increases the growth rate of new Tiberium crystals by 50%
+Additionally generates $15 every 5 seconds",Every Growth Stimulator may be built only on Tiberium field veinholes,Drone plattform,1.0,,,,,,0,0,0,0,0,0,0,1,0
+Disruption Tower,Nod,1000,3000,"Light (75% Cannon, 50% Rocket, 100% Grenade, 25% Gun, 1% Sniper)",10,-5,secret shrine,Projects invisibility bubble over base area,Cannot affect itself or other Disruption Towers,,1.0,,,,,,0,0,0,1,0,0,0,0,0
+Disruption Tower,Nod,500,3000,"Light (75% Cannon, 50% Rocket, 100% Grenade, 25% Gun, 1% Sniper)",10,-5,secret shrine,Projects invisibility bubble over base area,Cannot affect itself or other Disruption Towers,,1.0,,,,,,0,0,0,0,0,1,0,0,0
+voice of kane,Nod,1000,3000,"Light (75% Cannon, 50% Rocket, 100% Grenade, 25% Gun, 1% Sniper)",10,-5,operation center,"50% rate of fire increase
+50% suppression resistance
+25% armor bonus","Buffs nearby infantry within a radius 400
+Only one Voice of Kane may be built at a time",,2.0,,,,,,0,0,0,1,1,1,0,0,0
+Air Support Tower,Nod,500,2000,"Light (100% Cannon, 50% Rocket, 100% Grenade, 25% Gun, 1% Sniper)",5,-5,air tower,"Holds 4 landing pads for Vertigo bombers
+Can repair and rearm stored aircraft",none,,2.0,,,,,,0,0,0,1,0,1,0,0,0
+Combat Support Airfield,GDI,500,2000,"Light (100% Cannon, 50% Rocket, 100% Grenade, 25% Gun, 1% Sniper)",5,-5,airfield,"Holds 4 landing pads for Orca/Zocom Orca and Firehawks
+Can repair and rearm stored aircraft",none,,,,,,,,1,1,1,0,0,0,0,0,0
+Ion Cannon Control Center,GDI,5000,20000,"Heavy (75% Cannon, 50% Rocket, 100% Grenade, 25% Gun, 1% Sniper)",50,-20,tech center, Ion Cannon,Only one Ion Cannon Control Center may be built at a time,,3.0,20000.0,cannon/impacto,7 minutos,250.0,Cada pequeño haz iónico hace 1000 de daño de cañón,1,1,1,0,0,0,0,0,0
+Temple of Nod,Nod,5000,20000,"Heavy (75% Cannon, 50% Rocket, 100% Grenade, 25% Gun, 1% Sniper)",50,-20,tech lab,"Nuclear Missile Strike/	
+Master Computer Countermeasures:
+Reactivates any units paralyzed by EMP effects.
+This power is free and takes 0:30 to recharge.",nly one Temple of Nod may be built at a time,,3.0,20000.0,cannon/impacto,7 minutos,300.0,Desactiva PEM,0,0,0,1,1,1,0,0,0
+Rift Generator,Scrin,5000,20000,"Heavy (75% Cannon, 50% Rocket, 100% Grenade, 25% Gun, 1% Sniper)",50,-15,Technology assembler,Rift,"
+Only one Rift Generator may be built at a time",Drone plattform,3.0,18000.0,cannon/tiempo,7 minutos,300.0,none,0,0,0,0,0,0,1,1,1

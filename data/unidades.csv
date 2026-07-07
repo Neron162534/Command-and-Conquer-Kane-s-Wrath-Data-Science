@@ -1,0 +1,447 @@
+nombre,faccion,tipo_unidad,costo,tamano_escuadra,tamano_escuadra_mejorado,hp_base,hp_mejorado,hp_desplegado,hp_desplegado_mejorado,hp_por_unidad,hp_por_unidad_mejorado,danio_terrestre_base,multiplicador_terrestre,danio_terrestre_total,danio_terrestre_mejorado,danio_aereo_base,multiplicador_aereo,danio_aereo_total,danio_aereo_mejorado,danio_raw,tipo_danio_terrestre,tipo_danio_aereo,cadencia_base_s,cadencia_mejorada_s,recarga_base_aerea_s,cantidad_municion,tipo_cadencia,cadencia_raw,rango_base,rango_mejorado,rango_minimo,rango_maximo,rango_raw,clase_velocidad,velocidad_base,velocidad_mejorada,velocidad_raw,prerequisito,habilidades_especiales,notas,armadura_nombre,armadura_categoria,armadura_canon_pct,armadura_cohete_pct,armadura_granada_pct,armadura_bala_pct,armadura_sniper_pct,armadura_lateral_pct,armadura_trasera_pct,tiene_escudo,armadura_raw,nivel_aplastable,nivel_aplastamiento,vision,nivel_tecnologico,tiempo_construccion,lugar_fabricacion,mejoras,rol,tiene_sigilo,detecta_sigilo,rango_deteccion_sigilo,slots_guarnicion,tiene_emp,emp_duracion_s,emp_tipo,escala_combinada,formula_escala,call_for_transport,puede_guarnecer,inmune_tiberium,puede_desplegar,regenera_hp,inmune_mind_control,tiene_jetpack,GDI_Base,Steel_Talons,ZOCOM,Nod_Base,Black_Hand,Marked_of_Kane,Scrin_Base,Reaper_17,Traveler_59,es_modular,max_segmentos,hp_por_segmento,mechapede_toxin_danio,mechapede_toxin_tipo,mechapede_toxin_cadencia,mechapede_toxin_rango,mechapede_cura_aliados_hp_s,tier,tiempo_construccion_s
+Rifleman Squad,GDI,infanteria,300,6.0,,450.0,,,,75.0,,9.0,,9.0,18.0,,,,,"9 por miembro de la escuadra (Gun)
+18 por miembro de escuadra (Cañón) (mejora)",gun,,0.2,,,,por_disparo,"0,2 segundos por ráfaga, 0,35 segundos de recarga",260,,,,260,baja,57,,57,cuartel,Dig In (Foxhole) | Call for Transport | Dig In (+$100),hp_total estimado 6x75,Light,Ligero,25.0,25.0,75.0,100.0,100.0,100,100,No,"Ligero (25% Cañones, 25% Cohetes, 75% Granadas, 100% Armas, 100% Francotirador)
+Ligero (12% Cañones, 12% Cohetes, 40% Granadas, 50% Cañón, 100% Francotirador) (mejora)",0.0,0.0,350.0,1.0,0:03,Barracks,Composite Armor | Tiberium Field Suits (ZOCOM only) | AP Ammo,Infantería de línea generalista,No,No,,,No,,,No,,Si,No,No,No,No,No,No,1,1,1,0,0,0,0,0,0,,,,,,,,,,
+Missile Squad,GDI,infanteria,400,2.0,,600.0,,,,300.0,,500.0,,500.0,,500.0,,500.0,,500 (terrestre) 500 /aeero+75% dano por aeronave,rocket,rocket,3.6,,,,por_disparo,"3,6 segundos",350,,,,350,baja,55,,55,cuartel,Call for Transport | APC transport,,Light,Ligero,25.0,25.0,75.0,,100.0,100,100,No,"Ligero (25% Cañones, 25% Cohetes, 75% Granadas, 150% Cañón, 100% Francotirador)
+Ligero (12% Cañones, 12% Cohetes, 40% Granadas, 50% Cañón, 100% Francotirador) (mejora)",0.0,0.0,350.0,1.0,0:04,Barracks,Composite Armor | Tiberium Field Suits,Infantería antitanque y antiaéreo de corto alcance,No,No,,,No,,,No,,Si,No,No,No,No,No,No,1,1,1,0,0,0,0,0,0,,,,,,,,,,
+Engineer,GDI,infanteria,500,1.0,,75.0,,,,75.0,,,,,,,,,,0,,,0.0,,,,ninguno,0,0,,,,0,baja,36,,36,cuartel,Capture structures and walker husks | Repair structures and bridges | Call for Transport | Capture structures,no weapon,Light,Ligero,25.0,25.0,75.0,100.0,100.0,100,100,No,"Ligero (25% Cañones, 25% Cohetes, 75% Granadas, 100% Armas, 100% Francotirador)",0.0,0.0,50.0,1.0,0:05,Barracks,none,Ingeniero capturador de estructuras,No,No,,,No,,,No,,Si,No,No,No,No,No,No,1,0,1,0,0,0,0,0,0,,,,,,,,,,
+Combat Engineer,GDI,infanteria,500,1.0,,75.0,,,,75.0,,35.0,,35.0,,,,,,35,gun,,1.0,,,,por_disparo,"1 second pre-attack delay, 0.2 seconds per shot, additional 2.2 seconds between every 9 shots",125,,,,125,baja,36,,36,cuartel,"Capture structures and walker husks | Repair structures and bridges | Call for Transport | Capture structures and walker husks
+Repair structures and bridges
+CNCTW GDI Call for Transport Cameo Call for transport",,Light,Ligero,25.0,25.0,75.0,75.0,100.0,100,100,No,"Light (25% Cannon, 25% Rocket, 75% Grenade, 75% Gun, 100% Sniper)",0.0,0.0,100.0,1.0,0:05,Barracks,none,Ingeniero capturador con disuasión balística,No,No,,,No,,,No,,Si,No,No,No,No,No,No,0,1,0,0,0,0,0,0,0,,,,,,,,,,
+Grenadier Squad,GDI,infanteria,800,4.0,,1248.0,,,,312.0,,240.0,,240.0,,,,,,240,grenade,,1.3,,,,por_disparo,1.3 seconds,260,,,,260,media,48,,48,cuartel and Command Post,Clear garrisoned structure | EMP Grenades | Call for Transport | EMP Grenades upgrade 10s stun,,Light,Ligero,25.0,25.0,75.0,100.0,100.0,100,100,No,"Light (25% Cannon, 25% Rocket, 75% Grenade, 100% Gun, 100% Sniper)
+Light (12% Cannon, 12% Rocket, 40% Grenade, 50% Gun, 100% Sniper) (upgrade)",0.0,0.0,,2.0,0:08,Barracks,Composite Armor | Tiberium Field Suits (ZOCOM only) | EMP Grenades (GDI/ZOCOM only),Infantería asaltante antiblindaje y antigarrison,No,No,,,Si,10.0,temporal,No,,Si,Si,No,No,No,No,No,1,1,1,0,0,0,0,0,0,,,,,,,,,,
+Sniper Team,GDI,infanteria,1000,2.0,,300.0,,,,150.0,,400.0,,400.0,,,,,,400,sniper,,1.9,,,,por_disparo,1.9 seg,470,,,,470,media,55,,55,cuartel and Armoury,Call for Transport | Spotter for Juggernaut,Detects stealth | Stealthed if not moving | Can direct Juggernaut Bombardment onto a target while not moving,GDISniperArmor,Infanteria,25.0,25.0,75.0,100.0,100.0,100,100,No,"GDISniperArmor (25% Cannon, 25% Rocket, 75% Grenade, 100% Gun, 100% Sniper)",0.0,0.0,400.0,2.0,0:10,Barracks,none,Francotirador de largo alcance / designador de artillería,No,No,,,No,,,No,,Si,No,No,No,No,No,No,1,0,1,0,0,0,0,0,0,,,,,,,,,,
+Zone Troopers,GDI,infanteria,1300,4.0,,960.0,1440.0,,,240.0,360.0,840.0,,840.0,,,,,,840,cannon,,2.3,,,,por_disparo,2.3 seg,0,,,,,media,55,,55,Tech Center,Jetpacks (salto propulsado radio 250m) | Call for Transport | Jumpjets 10s cd / Railguns / Tiberium immune,Can't be crushed by lighter enemy vehicles | Can't lose health in Tiberium field,Heavy,Pesado,5.0,25.0,75.0,100.0,100.0,100,100,No,"Heavy (5% Cannon, 25% Rocket, 75% Grenade, 100% Gun, 100% Sniper)",1.0,0.0,,3.0,0:13,Barracks,Scanner Packs | Power Packs,Infantería de asalto pesado con movilidad aérea,No,No,,,No,,,No,,Si,No,Si,No,No,No,Si,1,0,0,0,0,0,0,0,0,,,,,,,,,,
+Commando,GDI,infanteria,2000,1.0,,500.0,,,,500.0,,10000.0,,10000.0,,,,,,10000,sniper,,0.5,,,,por_disparo,"0,5 x 5 segundos",300,,,,300carabina & 20bomb,media,60,,60,Tech Center and arsenal,Jetpack | Call for Transport | Jumpjets / Demo / doubled armor vs bullet+rocket+grenade,Can plant det-packs on enemy walkers | Immune to mind control | Only one Commando may be trained at a time,GDICommandoArmor,Infanteria,5.0,12.0,40.0,50.0,100.0,100,100,No,"GDICommandoArmor (5% Cañones, 12% Cohetes, 40% Granadas, 50% Armas, 100% Francotirador)",3.0,0.0,,,0:20,Barracks,none,Unidad especial: demolición e infiltración,No,No,,,No,,,No,,Si,No,No,No,No,Si,Si,1,0,1,0,0,0,0,0,0,,,,,,,,,,
+Zone Raiders,GDI,infanteria,1300,4.0,,960.0,1440.0,,,240.0,360.0,1000.0,,1000.0,,,,,,1000,grenade,,2.2,,,,por_disparo,2.2,310,,,,310,media,60,,60,tech center,Jetpacks (salto propulsado radio 250m) | Call for Transport | Jetpack /call transport,Immune to Tiberium exposure damage,Heavy,Pesado,5.0,25.0,75.0,100.0,100.0,100,100,No,"Heavy (5% Cannon, 25% Rocket, 75% Grenade, 100% Gun, 100% Sniper)",1.0,0.0,350.0,3.0,0:13,Barracks,Scanner Packs | Power Packs,Infantería de asalto sónico con movilidad aérea,No,No,,,No,,,No,,Si,No,Si,No,No,No,Si,0,0,1,0,0,0,0,0,0,,,,,,,,,,
+CC-6 Pitbull,GDI,vehiculo,700,1.0,,1450.0,,,,1450.0,,400.0,,400.0,,,,,,400 +150% Scalar air,rocket,,3.5,,,,por_disparo,3.5/4(mortero upgrade),250,300.0,,,250/300,alta,115,,115,none,AA / recon / +25% dmg vs ground,call to transport,GDIPitbullArmor,Vehiculo,100.0,75.0,50.0,50.0,1.0,110,150,No,"GDIPitbullArmor (100% Cannon, 75% Rocket, 50% Grenade, 50% Gun, 1% Sniper)
+110% side damage, 150% rear damage",2.0,0.0,350.0,1.0,0:07,fabrica de guerra,mortero 300 (Grenade,Vehículo de reconocimiento antiaéreo veloz,No,No,,,No,,,No,,No,No,No,No,No,No,No,1,1,1,0,0,0,0,0,0,,,,,,,,,,
+Guardian APC,GDI,vehiculo,700,1.0,,2800.0,,,,2800.0,,144.0,,144.0,288.0,144.0,,144.0,288.0,"144 (Gun) + 75% scalar vs. infantry
+288 (Gun) + 75% scalar vs. infantry (upgrade)
+Air attack
+144 (Gun)
+288 (Gun, upgrade)",gun,gun,0.25,,,,por_disparo,"0.25 seconds, each burst lasts 0.4 seconds",250,,,,250,media,72,,72,none,Minefield $300 / transport/call to transport,"Transport slots
+1,CNCTW Mine Drop Cameo Lay minefield/Minedrop
+CNCTW Evacuate Cameo Evacuate
+CNCTW GDI Call for Transport Cameo Call for transport",GDIGuardianAPCArmor,Vehiculo,100.0,75.0,50.0,55.0,1.0,110,150,No,"GDIGuardianAPCArmor (100% Cannon, 75% Rocket, 50% Grenade, 55% Gun, 1% Sniper)
+110% side damage, 150% rear damage
+",2.0,0.0,350.0,1.0,0:07,fabrica de guerra,AP Ammo,Transporte blindado modular multirol,No,No,,5.0,No,,,No,,Si,No,No,No,No,No,No,1,0,1,0,0,0,0,0,0,,,,,,,,,,
+Predator Tank,GDI,vehiculo,1100,1.0,,3400.0,,,,3400.0,,400.0,,400.0,572.0,,,,,"400 (Cannon)
+572 (Cannon) (upgrade)",cannon,,2.3,2.5,,,por_disparo,"2.3 seconds
+2.5 seconds (upgrade)",300,,,,300,media,60,,60,Refinery,Fire while moving / kiting,,GDIPredatorTankArmor,Vehiculo,100.0,75.0,25.0,25.0,1.0,110,150,No,"GDIPredatorTankArmor (100% Cannon, 75% Rocket, 25% Grenade, 25% Gun, 1% Sniper)
+110% side damage, 150% rear damage",2.0,1.0,350.0,1.0,0:11,fabrica de guerra,"
+Railguns Cameo Railguns (GDI and Steel Talons only)",Tanque principal de combate,No,No,,,No,,,No,,No,No,No,No,No,No,No,1,0,1,0,0,0,0,0,0,,,,,,,,,,
+Shatterer,GDI,vehiculo,1500,1.0,,3400.0,,,,3400.0,,1000.0,,1000.0,,,,,,1000 (Cannon) along a line with width of 10,grenade,,3.3,,,,por_disparo,3.3 seconds,350,,,,350,baja,60,,60,Command Post,"Linear sonic wave, Call for transport
+",cost buffed from 1000 to 1500,GDISonicTankArmor,Vehiculo,150.0,100.0,50.0,25.0,1.0,110,150,No,"GDISonicTankArmor (150% Cannon, 100% Rocket, 50% Grenade, 25% Gun, 1% Sniper)
+110% side damage, 150% rear damage",2.0,1.0,350.0,2.0,0:15,fabrica de guerra,none,Artillería sónica de área antiinfantería y antiestructura,No,No,,,No,,,No,,Si,No,No,No,No,No,No,1,0,0,0,0,0,0,0,0,,,,,,,,,,
+Slingshot,GDI,vehiculo,1000,1.0,,3400.0,,,,3400.0,,,,,,240.0,,240.0,450.0,"only air atacck 240 (Gun)
+450 (Gun) (upgrade)",,gun,0.1,,,,por_disparo,"0.1 seconds, each burst lasts 0.4 seconds",355,,,,355,alta,125,,125,Command Post,"AA specialist,call to transport",fastest GDI ground unit,GDISonicTankArmor,Vehiculo,150.0,100.0,50.0,25.0,1.0,110,150,No,"GDISonicTankArmor (150% Cannon, 100% Rocket, 50% Grenade, 25% Gun, 1% Sniper)
+110% side damage, 150% rear damage",2.0,1.0,350.0,2.0,0:10,fabrica de guerra,Tungsten shells BUT -5 Atacck range,Vehículo antiaéreo especializado de alta velocidad,No,No,,,No,,,No,,No,No,No,No,No,No,No,1,1,1,0,0,0,0,0,0,,,,,,,,,,
+Rig,GDI,vehiculo,2000,1.0,,2000.0,,5500.0,,2000.0,,500.0,,500.0,525.0,150.0,,150.0,,"500 (Cannon) with a 50% scalar versus structures
+525 (Cannon) with a 50% scalar versus structures (upgrade)
+Air attack
+150 per missile (Rocket) within a radius 5",cannon,,2.3,1.8,,,por_disparo,"2.3 seconds (cannon)
+1.8 seconds (cannon, upgrade)
+3.8 seconds (missile)",350,,,,"350 (cannon)
+400 (missile)",lenta,72,,72,War Factory,"Deploys: 5500 HP / stealth detect 400m / repair drones, convertirse en una ""Base de batalla"",Pack Up,self repair",HP 2000 mobile - 5500 deployed,GDIRigArmor,Vehiculo,100.0,75.0,25.0,25.0,1.0,110,150,No,"GDIRigArmor (100% Cannon, 75% Rocket, 25% Grenade, 25% Gun, 1% Sniper)
+110% side damage, 150% rear damage",2.0,1.0,250.0,2.0,0:20,fabrica de guerra,CNCTW Railguns Cameo Railguns (KW GDI and Steel Talons only),Plataforma de soporte desplegable: detección y reparación,No,Si,400.0,,No,,,No,,No,No,No,Si,Si,No,No,1,1,1,0,0,0,0,0,0,,,,,,,,,,
+Mammoth Tank,GDI,vehiculo,2500,1.0,,11500.0,,,,11500.0,,500.0,2.0,1000.0,2400.0,300.0,4.0,1200.0,,"500 (x2) (Cannon)
+1200 (x2) (Cannon, upgrade)
+300 (x4) (Rocket) within a radius 15",cannon,rocket,2.3,3.5,10.5,,por_disparo,"2.3 seconds (cannons)
+3.5 seconds (cannons, upgrade)
+10.5 (rocket pods)",300,,,,300,baja,45,,45,Tech Center,"Self-repair missiles, Adaptive Armor (Steel Talons only)",buffed from 10000 HP,GDIMammothTankArmor,Vehiculo,100.0,75.0,25.0,25.0,1.0,110,150,No,"GDIMammothTankArmor (100% Cannon, 75% Rocket, 25% Grenade, 25% Gun, 1% Sniper)
+110% side damage, 150% rear damage",3.0,3.0,350.0,3.0,0:25,fabrica de guerra,"Railguns Cameo Railguns (GDI and Steel Talons only)
+ Adaptive Armor Cameo Adaptive Armor (Steel Talons only)",Tanque pesado de primera línea inamovible,No,No,,,No,,,No,,No,No,No,No,Si,No,No,1,1,1,0,0,0,0,0,0,,,,,,,,,,
+Juggernaut,GDI,vehiculo,2200,1.0,,5000.0,,,,5000.0,,1000.0,,1000.0,,,,,,"1000 (x3, spread) (Cannon) within a radius 25",cannon,,3.0,,,,por_disparo,3,600,,100.0,600.0,100 min / 600 max,baja,40,,40,Tech Center,Artillery / Sniper synergy/ Bombard Spotted Target,"reload buffed 5s to 3s,Can crush lighter vehicle and heavy infantry enemy units
+Can shoot over buildings
+Leaves husk when destroyed",GDIJuggernaughtArmor,Vehiculo,100.0,75.0,25.0,25.0,1.0,110,150,No,"
+GDIJuggernaughtArmor (100% Cannon, 75% Rocket, 25% Grenade, 25% Gun, 1% Sniper)
+110% side damage, 150% rear damage",3.0,3.0,600.0,3.0,0:22,fabrica de guerra,none,Walker artillero de largo alcance con guía de francotirador,No,No,,,No,,,No,,No,No,No,No,No,No,No,1,0,0,0,0,0,0,0,0,,,,,,,,,,
+A-15 Orca,GDI,aeronave,1100,1.0,,1800.0,,,,,,750.0,6.0,4500.0,6750.0,,,,,"750 (x6) (Rocket) within a radius 10
+750 (x9) (Rocket) within a radius 10 (upgrade",rocket,,1.5,,7.5,,por_disparo,"
+1.5 seconds per missile, 7.5 seconds on landing pad to reload clip",250,,,,250,alta,175,,175,Airfield,"Sensor pod $100 / anti-stealth/ Pulse Scan Cameo Pulse Scan
+Sensor Pods Cameo Sensor pods Return to base Cameo Return to Base",6 missiles per salvo,GDIOrcaArmor,Vehiculo,100.0,100.0,100.0,100.0,1.0,100,100,No,"
+GDIOrcaArmor (100% Cannon, 100% Rocket, 100% Grenade, 100% Gun, 1% Sniper)",0.0,0.0,250.0,2.0,0:11,airfield," Sensor pod
+Hardpoints Cameo Hardpoints (KW only)",Aeronave de ataque rápido anticoste con misiles,No,Si,0.0,,No,,,No,,No,No,No,No,No,No,No,1,1,0,0,0,0,0,0,0,,,,,,,,,,
+Hammerhead,GDI,aeronave,1500,1.0,,2500.0,,,,,,450.0,,450.0,750.0,,,,,"only ground attack 450/sec (Gun)
+750/sec (Gun) (upgrade)",gun,,,,,,continuo,Continuous,300,,,,300,alta,160,,160,Airfield,"No return to base for reload / transport/ slots
+1 infantry squad",range buffed to 300/Infantry squad can attack when garrisoned,GDIHammerheadArmor,Vehiculo,100.0,100.0,100.0,100.0,1.0,100,100,No,"GDIHammerheadArmor (100% Cannon, 100% Rocket, 100% Grenade, 100% Gun, 1% Sniper)
+GDIHammerheadCeramicArmor (75% Cannon, 75% Rocket, 75% Grenade, 75% Gun, 1% Sniper) (upgrade)",0.0,0.0,350.0,2.0,0:15,airfield," AP Ammo Cameo AP Ammo
+Ceramic Armor Cameo Ceramic armour (ZOCOM only)",Aeronave de apoyo sostenido y transporte táctico,No,No,,4.0,No,,,No,,No,Si,No,No,No,No,No,1,1,1,0,0,0,0,0,0,,,,,,,,,,
+Firehawk,GDI,aeronave,1500,1.0,,2625.0,,,,,,1500.0,2.0,3000.0,4500.0,1000.0,4.0,4000.0,6000.0,"Ground attack
+1500 (x2) (Grenade) within a radius 25
+1500 (x3) (Grenade) within a radius 25 (upgrade)
+Air attack
+1000 (x4) (Rocket) within a radius 10
+1000 (x6) (Rocket) within a radius 10 (upgrade)",grenade,rocket,0.4,,10.0,,por_disparo,"0.4 seconds projectile, 10 seconds on landing pad to reload clip
+0.4 seconds projectile, 15 seconds on landing pad to reload clip (upgrade)",450,,,,"450 (Missile)
+200 (Bomb)",alta,190,210.0,"190 (normal)
+210 (boosted)",Airfield,"Stratospheric booster 20s cd / bombs or AA missiles/ Anti-Air Loadout Cameo Anti-Ground Loadout Cameo Change armament at Airfield
+Stratofighter Boosters Cameo Stratofighter Booster
+Return to base Cameo Return to base",none,GDIFirehawkArmor,Vehiculo,100.0,100.0,100.0,100.0,1.0,100,100,No,"GDIFirehawkArmor (100% Cannon, 100% Rocket, 100% Grenade, 100% Gun, 1% Sniper)
+ZOCOMFirehawkCeramicArmor (50% Cannon, 50% Rocket, 50% Grenade, 50% Gun, 1% Sniper) (upgrade)",0.0,0.0,350.0,3.0,0:15,airfield," Stratofighter Boosters Cameo Stratofighter Hardpoints Cameo Hardpoints (Kane's Wrath GDI and Steel Talons only)
+Ceramic Armor Cameo Ceramic armor (ZOCOM only)",Cazabombardero multirol de alta velocidad,No,No,,,No,,,No,,No,No,No,No,No,No,No,1,1,1,0,0,0,0,0,0,,,,,,,,,,
+Titan,GDI,vehiculo,1300,1.0,,3800.0,,,,3800.0,,450.0,,450.0,,,,,,450/625 upgrade,cannon,,2.3,,,,por_disparo,2.3/ 2.35 seconds (upgrade),325,,,,325,baja,50,,50,none,3 damage states / crush light vehicles/ Adaptive Armor,damage 625 with railgun upgrade,SteelTalonsTitanArmor,Vehiculo,110.0,70.0,25.0,25.0,1.0,110,120,No,"SteelTalonsTitanArmor (110% Cannon, 70% Rocket, 25% Grenade, 25% Gun, 1% Sniper)
+110% side damage, 120% rear damage",3.0,3.0,375.0,1.0,0:13,fabrica de guerra,"Railguns Cameo Railguns
+ Adaptive Armor Cameo Adaptive Armor",Mech principal de combate adaptativo (Steel Talons),No,No,,,No,,,No,,No,No,No,No,No,No,No,0,1,0,0,0,0,0,0,0,,,,,,,,,,
+Wolverine,GDI,vehiculo,900,1.0,,2000.0,,,,,,216.0,,216.0,532.0,,,,,"216 (Gun) + 75% scalar to infantry
+532 (Gun) + 75% scalar to infantry (upgrade)",gun,,0.4,,,,por_disparo,"0.4 seconds per burst, 0.25 seconds between bursts",300,,,,300,alta,70,,70,none,"Anti-infantry bipod, Llamada de transporte
+Recibe menos daño cuando está cerca de estructuras",stats incomplete - fill from game,Medium,Medio,100.0,75.0,75.0,50.0,1.0,100,100,No,"Medium (100% Cannon, 75% Rocket, 75% Grenade, 50% Gun, 1% Sniper)",2.0,0.0,450.0,1.0,0:09,fabrica de guerra,AP Ammo,Mech ligero antiinfantería de hostigamiento,No,No,,,No,,,No,,Si,No,No,No,No,No,No,0,1,0,0,0,0,0,0,0,,,,,,,,,,
+Behemoth,GDI,vehiculo,2200,1.0,,5500.0,,,,,,1000.0,,1000.0,,,,,,"1000 (x3, spread) (Cannon) within a radius 25",cannon,,3.0,,,,por_disparo,3s,600,,100.0,600.0,100 min/600 max,lenta,40,,40,War Factory,"Artillery / infantry garrison slots/ Transport slots
+1, evacuate and disparar de lejos ayudado por los snipers","Can shoot over buildings
+Vulnerable to det-packs
+Leaves husk when destroyed
+Infantry squad can attack when garrisoned",GDIJuggernaughtArmor,Vehiculo,100.0,75.0,25.0,25.0,1.0,110,150,No,"
+GDIJuggernaughtArmor (100% Cannon, 75% Rocket, 25% Grenade, 25% Gun, 1% Sniper)
+110% side damage, 150% rear damage",3.0,3.0,600.0,3.0,0:22,fabrica de guerra,none,Artillería walker con guarnición defensiva integrada,No,No,,2.0,No,,,No,,No,Si,No,No,No,No,No,0,1,0,0,0,0,0,0,0,,,,,,,,,,
+Mobile Repair Transport,GDI,vehiculo,700,1.0,,2800.0,,,,,,,,,,,,,,0,,,0.0,,,,ninguno,0,100,,,,100,lenta,60,,60,War Factory,"Repair drones leash 100m,CNCTW Mine Drop Cameo Mine Drop
+CNCTW Evacuate Cameo Drop off
+CNCTW Repairer Cameo Repair Vehicle
+CNCTW GDI Call for Transport Cameo Call for transport","nfantry squad can attack when garrisoned. Slots 1.
+",ZOCOMRepairAPCArmor,Vehiculo,100.0,75.0,50.0,55.0,1.0,110,150,No,"ZOCOMRepairAPCArmor (100% Cannon, 75% Rocket, 50% Grenade, 55% Gun, 1% Sniper)
+110% side damage, 150% rear damage",2.0,0.0,350.0,1.0,0:07,fabrica de guerra,none,Vehículo de reparación táctica de largo alcance,No,No,,,No,,,No,,Si,Si,No,No,No,No,No,0,1,0,0,0,0,0,0,0,,,,,,,,,,
+MARV,GDI,epico,5000,1.0,,19500.0,,,,,,1200.0,,1200.0,,,,,,"1200 per shot (Cannon) within a radius 30 (main weapon)
+300/sec (Gun) (Gun turret)
+300 (x2) (Rocket) within a radius 15 (Rocket turret)
+180 (x4) (Grenade) within a radius 20 (Grenade turret)
+500 per shot (Sniper) (Sniper nest)
+840 (Cannon) (Railgun turret)
+1000 (x4) (Cannon) within a radius 50 (Sonic turret)
+Air attack
+300 damage per missile (Rocket) within a radius 15 (Rocket turret)",cannon,,1.75,,,,por_disparo,"1.75 seconds once clip starts firing, 2.35 seconds in between every clip (3 shots) (main weapon)
+Continuous (Gun turret)
+4.1 seconds between volleys (Rocket turret)
+1 second to fire 4 grenades, 2.3 seconds between volleys (Grenade turret)
+0.2 seconds pre-attack, 0.2 seconds to fire a shot (2 shots), 2.1 seconds reload (Sniper nest)
+2.43 seconds between shots (Railgun turret)
+1 second to fire 4 sonic grenades, 1.3 seconds between volleys (Sonic turret)",350,,,,"350 (main weapon, Rocket turret)
+260 (Gun turret, Grenade turret)
+450 (Sniper nest)
+325 (Railgun turret)
+300 (Sonic turret)",muy_lenta,32,,32,Reclamator Hub and Tech Center,"4 garrison slots / Tiberium harvest while moving / crush/Tiberium Harvester
+Self-repair (Repair module), stacks up to 4
+Clear garrisoned structure (Grenade turret)","Only one MARV may be deployed at a time
+Each repair module restores 30 health per second
+Can instantly convert harvested Tiberium into credits at 33% standard value",GDIMARVArmor,Epico,43.0,33.0,10.0,5.0,1.0,100,125,No,"
+GDIMARVArmor (43% Cannon, 33% Rocket, 10% Grenade, 5% Gun, 1% Sniper)
+125% rear damage",4.0,4.0,350.0,4.0,0:50,Reclamator hub,with slots,Unidad épica: fortaleza móvil y cosechadora de tiberio,No,No,,4.0,No,,,No,,No,Si,No,Si,Si,No,No,1,1,1,0,0,0,0,0,0,,,,,,,,,,
+Zone Shatterer,GDI,vehiculo,1600,1.0,,3400.0,,,,,,1000.0,,1000.0,,,,,,"1000 (Cannon) along a line with width 10
+1500 (Cannon) along a line with width 10 (overcharged)",grenade,,3.3,,,,por_disparo,3.3 seconds,350,,,,350,baja,60,,60,Command Post,"Overload beam 1500 dmg / 6s self-disable after/Overload Beam Cameo Overload Beam
+CNCTW GDI Call for Transport Cameo Call for transport",replaces Shatterer,GDISonicTankArmor,Vehiculo,150.0,100.0,50.0,25.0,1.0,110,150,No,"GDISonicTankArmor (150% Cannon, 100% Rocket, 50% Grenade, 25% Gun, 1% Sniper)
+110% side damage, 150% rear damage",2.0,1.0,350.0,2.0,0:16,fabrica de guerra,none,Artillería sónica de sobrecarga puntual devastadora,No,No,,,No,,,No,,Si,No,No,No,No,No,No,0,0,1,0,0,0,0,0,0,,,,,,,,,,
+ZOCOM Orca,GDI,aeronave,1500,1.0,,,,,,,,,,,,,,,,,,,,,,,ninguno,,0,,,,,,175,,175,Airfield,5-shot magazine / ceramic armor upgrade,replaces A-15 Orca,,,,,,,,100,100,No,,,,,,,,,Aeronave de ataque sónico con armadura cerámica (ZOCOM),No,No,,,No,,,No,,No,No,No,No,No,No,No,0,0,1,0,0,0,0,0,0,,,,,,,,,,
+Militant Squad,Nod,infanteria,200,9.0,10.0,360.0,,,,40.0,,81.0,,81.0,,,,,,81,gun,,0.35,,,,por_disparo,0.35 seg,250,,,,250,baja,43,,43,none,call for transport,includes rocket variant | Escuadra +1 con Confessor,NODMilitantArmor,Infanteria,25.0,50.0,75.0,100.0,100.0,100,100,No,"NODMilitantArmor (25% Cannon, 50% Rocket, 75% Grenade, 100% Gun, 100% Sniper)",0.0,0.0,350.0,1.0,0:02,Mano de nod,,Infantería de línea económica / reconocimiento,No,No,,,No,,,No,,Si,No,No,No,No,No,No,0,0,0,1,0,0,0,0,0,,,,,,,,,,
+Militant Rocket Squad,Nod,infanteria,400,2.0,,600.0,,,,300.0,,250.0,,250.0,,,,,,250 t/ +5.75% A,rocket,rocket,3.0,,,,por_disparo,3 seg,350,,,,350,slow,43,,43,none,call for transport,none,NODRocketMilitantArmor,Infanteria,25.0,50.0,75.0,150.0,100.0,100,100,No,"NODRocketMilitantArmor (25% Cannon, 50% Rocket, 75% Grenade, 150% Gun, 100% Sniper)
+NODMilitantArmor_TiberiumInfused (25% Cannon, 50% Rocket, 75% Grenade, 100% Gun, 100% Sniper) (upgrade)",0.0,0.0,350.0,1.0,0:04,Mano de nod,,Infantería antitanque y antiaéreo económica,No,No,,,No,,,No,,Si,No,No,No,No,No,No,0,0,0,1,0,1,0,0,0,,,,,,,,,,
+Saboteur,Nod,infanteria,500,1.0,,75.0,,,,75.0,,,,,,,,,,0,,,0.0,,,,ninguno,none,0,,,,0,baja,36,,36,Hand of Nod,"Booby Trap / capture epic units, repair structures and bridges and call for transport",no weapon,Light,Ligero,25.0,25.0,75.0,100.0,100.0,100,100,No,"Light (25% Cannon, 25% Rocket, 75% Grenade, 100% Gun, 100% Sniper)",0.0,0.0,350.0,1.0,0:05,Mano de nod,mas 36 de velocidad olny marked of kane,Infiltrador: sabotaje de estructuras y captura de épicos,No,No,,,No,,,No,,Si,No,No,No,No,No,No,0,0,0,1,1,1,0,0,0,,,,,,,,,,
+Fanatics,Nod,infanteria,700,5.0,,750.0,,,,150.0,,4000.0,,4000.0,,,,,,4000,grenade,,0.0,,,,ninguno,none,20,,,,20,baja,70,,70,Operations Center,Suicide / buffed +54% dmg +25% blast radius,"human missile vs tanks, Call for transport (Nod and Marked of Kane only)
+Explodes when crushed",NODFanaticArmor,Infanteria,25.0,25.0,75.0,200.0,100.0,100,100,No,"NODFanaticArmor (25% Cannon, 25% Rocket, 75% Grenade, 200% Gun, 100% Sniper)
+NODFanaticArmor_TiberiumInfused (25% Cannon, 25% Rocket, 75% Grenade, 100% Gun, 100% Sniper) (upgrade)",0.0,0.0,350.0,2.0,0:07,Mano de nod,Tiberium infusion (Nod and Marked of Kane only),Infantería suicida antitanque de saturación masiva,No,No,,,No,,,No,,Si,No,No,No,No,No,No,0,0,0,1,1,1,0,0,0,,,,,,,,,,
+Shadow Team,Nod,infanteria,800,4.0,,600.0,,,,150.0,,120.0,,120.0,,,,,,120,sniper,,0.4,,,,por_disparo,0.4,225,,,,225/20,media,90,,90,Secret Shrine,Permanent stealth static / Glider / Artillery Beacon,120 velocidad cuadno vuela 1800x4 atack granade eidficios,NODShadowArmor,Infanteria,25.0,25.0,75.0,100.0,100.0,100,100,No,"NODShadowArmor (25% Cannon, 25% Rocket, 75% Grenade, 100% Gun, 100% Sniper)",0.0,0.0,350.0,3.0,0:08,mano de nod,none,Infantería furtiva: infiltración y designación de artillería,Si,No,,,No,,,No,,No,No,No,No,No,No,No,0,0,0,1,0,1,0,0,0,,,,,,,,,,
+Black Hand Trooper,Nod,infanteria,900,6.0,,3000.0,,,,500.0,,67.0,,67.0,100.0,,,,,"67/sec (Grenade) within a radius 15
+100.5/sec (Grenade) within a radius 15 (upgrade)",grenade,,,,,,continuo,"Continuous, 1 second delay in switching between targets",180,,,,180,baja,50,,50,Operations Center,Clear garrisoned structure Nod Call for Transport Call for transport (Nod only),,NODBlackHandArmor,Infanteria,5.0,50.0,75.0,100.0,100.0,100,100,No,"NODBlackHandArmor (5% Cannon, 50% Rocket, 75% Grenade, 100% Gun, 100% Sniper)",0.0,0.0,350.0,2.0,0:09,mano de nod,puryfing flame(blackhand),Infantería incendiaria antiinfantería y antiestructura,No,No,,,No,,,No,,Si,Si,No,No,No,No,No,0,0,0,1,1,0,0,0,0,,,,,,,,,,
+Nod Commando,Nod,infanteria,2000,1.0,,500.0,,,,500.0,,10000.0,,10000.0,,,,,,10000,sniper,,0.5,,,,por_disparo,"0.5 seconds, each burst lasts 5 seconds (pistol)
+at least 1.1 seconds between charges (det-packs)",300,,,,"300 (pistol)
+20 (det-packs)",media,60,,60,"Secret Shrine
+Tech Lab","Dual laser / Demo / permanent stealth when not firing, Stealthed if not moving (Nod and Marked of Kane only)
+CNCTW Nod Call for Transport Cameo Call for transport (Nod and Marked of Kane only). 9999% damage scalar for valid targets (det-packs)","Can planted det-packs on enemy walkers
+Immune to mind control
+Only one Commando may be trained at a time (Nod and Marked of Kane only)
+Only two Commando may be trained at a time (Black Hand only)
+Start with heroic rank (Black Hand only)",NodCommandoArmor,Infanteria,5.0,12.0,40.0,50.0,100.0,110,150,No,"NodCommandoArmor (5% Cannon, 12% Rocket, 40% Grenade, 50% Gun, 100% Sniper)
+110% side damage, 150% rear damage",3.0,0.0,350.0,3.0,0:20,mano de nod,,Unidad especial furtiva: doble arma y demolición,Si,No,,,No,,,No,,Si,No,No,No,No,Si,No,0,0,0,1,1,1,0,0,0,,,,,,,,,,
+Awakened,Nod,infanteria,500,3.0,,900.0,,,,300.0,,18.0,3.0,54.0,150.0,,,,,"18 (x3) (Gun) per squad member
+150 (Cannon) per squad member (upgrade)",gun,,0.3,2.6,,,por_disparo,"0.3 seconds per burst, 0.35 seconds reload
+2.6 seconds (upgrade)",250,300.0,,,"250
+300 (upgrade)",baja,45,,45,none," Nod Call for Transport Cameo Call for transport
+ EMP Blast Cameo EMP blast.",,NODCyborgInfantryArmor,Infanteria,25.0,50.0,75.0,100.0,100.0,100,100,No,"NODCyborgInfantryArmor (25% Cannon, 50% Rocket, 75% Grenade, 100% Gun, 100% Sniper)",0.0,0.0,350.0,1.0,0:05,mano de nod,Charged particle beams,Infantería cibernética EMP antiblindaje,No,No,,,Si,,pasivo,No,,Si,No,No,No,No,No,No,0,0,0,0,0,1,0,0,0,,,,,,,,,,
+Enlightened,Nod,infanteria,1200,3.0,,1950.0,,,,650.0,,150.0,,150.0,250.0,,,,,"150 (Cannon) damage per squad member
+250 (Cannon) damage per squad member (upgrade)",cannon,,0.63,,,,por_disparo,"0.63 seconds pre-attack delay, 1.7 seconds firing duration, 0.25 seconds reload time
+0.63 seconds pre-attack delay, 1.9 seconds firing duration, 0.25 seconds reload time (upgrade)",300,,,,300,media,40,80.0,40/80(upgrade),"
+Secret shrine"," Nod Call for Transport Cameo Call for transport
+ EMP Blast Cameo EMP blast",none,NODEnlightenedArmor,Ligero,5.0,12.0,40.0,50.0,100.0,100,100,No,"NODEnlightenedArmor (5% Cannon, 12% Rocket, 40% Grenade, 50% Gun, 100% Sniper)",1.0,0.0,350.0,3.0,0:12,mano de nod,Cybernetic legs (+40 speed) Supercharged Particle Beams Cameo Supercharged particle beams,Infantería cibernética de élite: pulso EMP de área,No,No,,,Si,,pasivo,No,,Si,No,No,No,No,No,No,0,0,0,0,0,1,0,0,0,,,,,,,,,,
+Tiberium trooper,Nod,infanteria,900,6.0,,1800.0,,,,300.0,,27.0,,27.0,,,,,,27 per squad member (Grenade) within a radius 15,grenade,,,,,,continuo,"Continuous, 1 second delay in switching between targets",300,,,,300,media,40,80.0,40/80 (upgrade),Operations center,"
+Clear garrisoned structure
+Nod Call for Transport Cameo Call for transport","Liquid Tiberium Sprayer slows down targeted vehicles by 50%
+Does not affect Avatar and Purifier",NODBlackHandArmor,Infanteria,5.0,50.0,75.0,100.0,100.0,100,100,No,"NODBlackHandArmor (5% Cannon, 50% Rocket, 75% Grenade, 100% Gun, 100% Sniper)",0.0,0.0,350.0,2.0,0:09,mano de nod,Cybernetic legs,Infantería bioquímica anticubierta y antigarrison,No,No,,,No,,,No,,Si,Si,No,No,No,No,No,0,0,0,0,0,1,0,0,0,,,,,,,,,,
+Attack Bike,Nod,vehiculo,600,1.0,,800.0,,,,800.0,,300.0,2.0,600.0,900.0,300.0,2.0,600.0,900.0,"300 (x2) (Rocket) within a radius 10 + 50% scalar vs. infantry
+450 (x2) (Rocket) within a radius 10 + 50% scalar vs. infantry (upgrade)               air atacck:300 (x2) (Rocket) within a radius 10 + 100% scalar vs. aircraft
+450 (x2) (Rocket) within a radius 10 + 200% scalar vs. aircraft (upgrade)",rocket,rocket,3.8,4.0,,,por_disparo,"3.8 seconds
+4 seconds (upgrade)",290,,,,290,alta,160,,160,none,AA / recon/  Call for transport (Nod and Marked of Kane only)/Detects stealth,fragile but lethal,NODAttackBikeArmor,Vehiculo,110.0,110.0,75.0,50.0,1.0,110,150,No,"NODAttackBikeArmor (110% Cannon, 110% Rocket, 75% Grenade, 50% Gun, 1% Sniper)
+110% side damage, 150% rear damage",2.0,0.0,350.0,1.0,0:06,fabrica de guerra,Tiberium core missiles,Moto de reconocimiento antiaéreo y hostigamiento,No,Si,0.0,,No,,,No,,Si,No,No,No,No,No,No,0,0,0,1,1,1,0,0,0,,,,,,,,,,
+Raider Buggy,Nod,vehiculo,500,1.0,,1600.0,,,,1600.0,,90.0,,90.0,100.0,90.0,,90.0,100.0,"90 (Gun) + 75% scalar vs. infantry
+100 (Gun) + 50% scalar vs. infantry (upgrade)
+Air attack
+90 (Gun) + 200% scalar vs. aircraft
+100 (Gun) + 200% scalar vs. aircraft (upgrade)",gun,gun,0.6,0.7,,,por_disparo,"0.6 seconds, each burst lasts 0.3 seconds
+0.7 seconds (upgrade)",250,,,,250,alta,130,,130,none,"EMP Burst 10s (self-included) Nod Call for Transport Cameo Call for transport (Nod and Marked of Kane only)
+CNCTW EMP Coils Cameo EMP burst",Detects stealth (Black Hand and Marked of Kane only),NODScorpionBuggyArmor,Vehiculo,100.0,50.0,50.0,25.0,1.0,110,150,No,"
+NODScorpionBuggyArmor (100% Cannon, 50% Rocket, 50% Grenade, 25% Gun, 1% Sniper)
+110% side damage, 150% rear damage",2.0,0.0,350.0,1.0,0:05,fabrica de guerra,Spitfire laser capacitors (Nod only) EMP Coils Cameo EMP coils,Vehículo de hostigamiento EMP antiinfantería,No,No,,,Si,10.0,temporal,No,,Si,No,No,No,No,No,No,0,0,0,1,1,1,0,0,0,,,,,,,,,,
+Scorpion Tank,Nod,vehiculo,800,1.0,,2400.0,2760.0,,,2400.0,2760.0,240.0,,240.0,520.0,,,,,"240 (Cannon)
+520 (Cannon) + 50% scalar vs. infantry (upgrade)",cannon,,2.0,3.5,,,por_disparo,"2 seconds
+3.5 seconds (upgrade)",275,,,,275,media,90,,90,Refinery,"Dozer Blades +15% omnidirectional armor + mine clearing, call for transport",Dozer Blades upgrade (+$300): nivel_aplastamiento → 2 (puede aplastar Zone Troopers y similares nivel_aplastable=1). Tambien neutraliza explosion pasiva de Disintegrators al aplastarlos.,NODRaiderTankArmor,Vehiculo,100.0,75.0,25.0,25.0,1.0,110,150,No,"NODRaiderTankArmor (100% Cannon, 75% Rocket, 25% Grenade, 25% Gun, 1% Sniper)
+110% side damage, 150% rear damage",1.0,1.0,350.0,1.0,0:08,fabrica de guerra," Laser Capacitors Cameo Spitfire laser capacitors (Nod only)
+Dozer Blades Cameo Dozer blades",Tanque principal de combate económico,No,No,,,No,,,No,,Si,No,No,No,No,No,No,0,0,0,1,1,1,0,0,0,,,,,,,,,,
+Reckoner,Nod,vehiculo,900,1.0,,2200.0,2530.0,3700.0,4255.0,,,,,,,,,,,0,,,0.0,,,,ninguno,0,400,,,,400,alta,120,,120,War Factory,APC: 2 garrison to irreversible bunker 3 garrison,Infantry cannot fire out of Reckoner until it deploys | Bunker protects from garrison clearing attacks | Deploying grants a 75% armor bonus | Immune to mines and Disintegrator crush explosion (with dozer blades) | APC: 2 garrison → irreversible bunker 3 garrison | Dozer Blades upgrade disponible igual que Scorpion Tank,NODBunkerTruckArmor,Vehiculo,100.0,75.0,50.0,55.0,1.0,110,150,No,"NODBunkerTruckArmor (100% Cannon, 75% Rocket, 50% Grenade, 55% Gun, 1% Sniper)
+110% side damage, 150% rear damage",1.0,1.0,350.0,2.0,0:09,fabrica de guerra,Dozer blades,Transporte blindado de asalto / búnker desplegable,No,No,,2.0,No,,,No,,No,Si,No,Si,No,No,No,0,0,0,1,1,1,0,0,0,,,,,,,,,,
+Flame Tank,Nod,vehiculo,1200,1.0,,3700.0,,,,,,960.0,,960.0,,,,,,"960/sec (Grenade) within a radius 40 + 150% scalar vs. buildings
+2727/sec (Grenade) within a radius 40 + 150% scalar vs. buildings (upgrade)",grenade,,,,,,continuo,"Continuous, 0.5 second delay in switching between targets",150,,,,150,alta,75,,75,War Factory,Purifying Flame DPS 3136 / -25% vulnerability to cannon/Clear garrisoned structure,Explodes violently upon death,NODFlameTankArmor,Vehiculo,150.0,75.0,25.0,25.0,1.0,110,150,No,"
+NODFlameTankArmor (150% Cannon, 75% Rocket, 25% Grenade, 25% Gun, 1% Sniper)
+110% side damage, 150% rear damage",2.0,1.0,350.0,2.0,0:12,fabrica de guerra,Purifying Flame Cameo Purifying Flame (Black Hand only),Tanque incendiario antiinfantería y antiestructura (DPS continuo),No,No,,,No,,,No,,No,Si,No,No,No,No,No,0,0,0,1,0,0,0,0,0,,,,,,,,,,
+Flame Tank,Nod,vehiculo,1200,1.0,,4440.0,,,,,,960.0,,960.0,2727.0,,,,,"960/sec (Grenade) within a radius 40 + 150% scalar vs. buildings
+2727/sec (Grenade) within a radius 40 + 150% scalar vs. buildings (upgrade)",grenade,,,,,,continuo,"Continuous, 0.5 second delay in switching between targets",150,,,,150,alta,75,,75,War Factory,Purifying Flame DPS 3136 / -25% vulnerability to cannon/Clear garrisoned structure,Starts at veteran rank — 4440 HP is base combat HP. Explodes violently upon death,NODFlameTankArmor,Vehiculo,150.0,75.0,25.0,25.0,1.0,110,150,No,"
+NODFlameTankArmor (150% Cannon, 75% Rocket, 25% Grenade, 25% Gun, 1% Sniper)
+110% side damage, 150% rear damage",2.0,1.0,350.0,2.0,0:12,fabrica de guerra,Purifying Flame Cameo Purifying Flame (Black Hand only),Tanque incendiario veterano de élite: DPS máximo desde inicio (Black Hand),No,No,,,No,,,No,,No,Si,No,No,No,No,No,0,0,0,0,1,0,0,0,0,,,,,,,,,,
+Beam Cannon,Nod,vehiculo,1000,1.0,,3000.0,,,,,,150.0,,150.0,,,,,,150,cannon,,1.7,,,,por_disparo,"1 second pre-attack delay, 1.7 seconds between switching targets",600,,,,600,lenta,75,,75,Operations Center,"Obelisk overcharge +10% range+rate / Venom relay/Can combine beam attack with other Beam Cannons, dealing (150)×n^2 Grenade damage/ Nod Call for Transport Cameo Call for transport (Nod and Marked of Kane only)
+CNCTW Charge Defenses Cameo Charge Defenses
+CNCTW Signature Generators Active Cameo Reflector Beam (Nod and Marked of Kane only)",range buffed +20%,NODBeamCannonArmor,Vehiculo,100.0,75.0,50.0,50.0,1.0,110,150,No,"
+NODBeamCannonArmor (100% Cannon, 75% Rocket, 50% Grenade, 50% Gun, 1% Sniper)
+110% side damage, 150% rear damage",1.0,0.0,600.0,2.0,0:10,fabrica de guerra,0,Artillería láser: asedio de largo alcance y amplificador de Obelisco,No,No,,,No,,,Si,150*n^2,Si,No,No,No,No,No,No,0,0,0,1,1,1,0,0,0,,,,,,,,,,
+Stealth Tank,Nod,vehiculo,1800,1.0,,1875.0,,,,,,340.0,10.0,3400.0,4300.0,340.0,10.0,3400.0,4300.0,"340 (x10) (Rocket) within a radius 10
+430 (x10) (Rocket) within a radius 10 (upgrade)
+Air attack
+340 (x10) (Rocket) within a radius 10 + 150% scalar vs. aircraft
+430 (x10) (Rocket) within a radius 10 + 200% scalar vs. aircraft (upgrade)",rocket,rocket,5.1,,,,por_disparo,"5.1 seconds, each volley lasts 1 second",275,,,,275,alta,120,,120,Operations Center,"Permanent stealth while reloading,Stealthed if not attacking",none,NODStealthTankArmor,Vehiculo,100.0,75.0,25.0,25.0,1.0,110,150,No,"
+NODStealthTankArmor (100% Cannon, 75% Rocket, 25% Grenade, 25% Gun, 1% Sniper)
+110% side damage, 150% rear damage",2.0,1.0,350.0,3.0,0:18,fabrica de guerra," Tiberium core missiles
+",Tanque furtivo antivehículo de largo alcance,Si,No,,,No,,,No,,No,No,No,No,No,No,No,0,0,0,1,0,1,0,0,0,,,,,,,,,,
+Specter,Nod,vehiculo,1500,1.0,,2400.0,,,,,,1200.0,,1200.0,,,,,,1200 (Cannon) within a radius 110,cannon,,5.0,,,,por_disparo,5,750,,250.0,750.0,250 min/750 max,media,90,,90,tech lab,"Shadow Team beacon targeting/ Bombardment Cameo Bombard Deployed Beacon (Nod and Marked of Kane only)
+ Nod Call for Transport Cameo Call for transport (Nod and Marked of Kane only","fires every 5s, Stealthed if not attacking (Nod and Marked of Kane only)",NODRaiderTankArmor,Vehiculo,100.0,75.0,25.0,25.0,1.0,110,150,No,"NODRaiderTankArmor (100% Cannon, 75% Rocket, 25% Grenade, 25% Gun, 1% Sniper)
+110% side damage, 150% rear damage",2.0,1.0,850.0,3.0,0:15,fabrica de guerra,,Artillería fantasmal furtiva de largo alcance,Si,No,,,No,,,No,,Si,No,No,Si,No,No,No,0,0,0,1,0,1,0,0,0,,,,,,,,,,
+Specter,Nod,vehiculo,1500,1.0,,2400.0,,,,,,1200.0,,1200.0,,,,,,1200 (Cannon) within a radius 110,cannon,,5.0,,,,por_disparo,5,750,,250.0,750.0,250 min/750 max,media,90,,90,tech lab,"Shadow Team beacon targeting/ Bombardment Cameo Bombard Deployed Beacon (Nod and Marked of Kane only)
+ Nod Call for Transport Cameo Call for transport (Nod and Marked of Kane only","fires every 5s, Stealthed if not attacking (Nod and Marked of Kane only) | Variante Black Hand: sin sigilo",NODRaiderTankArmor,Vehiculo,100.0,75.0,25.0,25.0,1.0,110,150,No,"NODRaiderTankArmor (100% Cannon, 75% Rocket, 25% Grenade, 25% Gun, 1% Sniper)
+110% side damage, 150% rear damage",2.0,1.0,850.0,3.0,0:15,fabrica de guerra,,Artillería fantasmal furtiva de largo alcance,No,No,,,No,,,No,,Si,No,No,Si,No,No,No,0,0,0,0,1,0,0,0,0,,,,,,,,,,
+Avatar Warmech,Nod,vehiculo,2200,1.0,,11000.0,,,,,,900.0,,900.0,,,,,,"900 (Cannon), with a 50% scalar versus infantry (Obelisk laser)
+1100 (Cannon) (Beam Cannon)
+960/sec (Grenade) within a radius 40 (Flame Tank)",cannon,,2.3,,,,por_disparo,"2.3 seconds (Obelisk laser)
+1.45 seconds (Beam Cannon)
+Continuous, 0.5 second delay in switching between targets (Flame Tank)",375,,,,"375 (Obelisk laser, Beam Cannon)
+200 (Flame Tank)",lenta,50,,50,Tech Lab,"Laser 1100 dmg / Flamethrower range 200 / steal abilities/deteccion de invisivildad/Commandeer technology Commandeer technology
+Detects stealth (Attack Bike)
+Stealthed if not attacking (Stealth Tank)
+Clear garrisoned structure (Flame Tank)","steals: Beam Cannon gun / Stealth Tank cloak / Attack Bike radar/armament: Obelisk laser
+Particle beam laser (Beam Cannon)
+Flamethrower (Flame Tank)
+Stealth detector (Attack Bike)
+Stealth Generator (Stealth Tank)/Can shoot over buildings
+Vulnerable to det-packs
+Leaves husk when destroyed",NODAvatarArmor,Vehiculo,100.0,100.0,25.0,25.0,1.0,110,150,No,"
+NODAvatarArmor (100% Cannon, 100% Rocket, 25% Grenade, 25% Gun, 1% Sniper)
+110% side damage, 150% rear damage",3.0,3.0,450.0,3.0,0:22,fabrica de guerra,none,Mech pesado multiherramienta: ladrón de habilidades enemigas,No,No,,,No,,,No,,No,Si,No,No,No,No,No,0,0,0,1,0,1,0,0,0,,,,,,,,,,
+Militant Rocket Squad,Nod,infanteria,400,2.0,,600.0,990.0,,,300.0,330.0,250.0,,250.0,,250.0,,250.0,,"250 t/ +5.75% A250 per squad member (Rocket) within a radius 5
+Air attack
+250 per squad member (Rocket) within a radius 5, 75% damage to aircraft",rocket,rocket,3.0,,,,por_disparo,3 seg,350,,,,350,lenta,43,,43,none,"call for transport/Confessor Upgrd Cameo Confessor upgrade (Nod only)
+KW Black Disciples Cameo Black Disciple (Black Hand only)
+CNCTW Tiberium Infusion Cameo Tiberium infusion (Nod and Marked of Kane only)",none,NODRocketMilitantArmor,Infanteria,25.0,50.0,75.0,150.0,100.0,100,100,No,"NODRocketMilitantArmor (25% Cannon, 50% Rocket, 75% Grenade, 150% Gun, 100% Sniper)
+NODMilitantArmor_TiberiumInfused (25% Cannon, 50% Rocket, 75% Grenade, 100% Gun, 100% Sniper) (upgrade)",0.0,0.0,350.0,1.0,0:04,Mano de nod,"CNCTW Confessor Upgrd Cameo Confessor upgrade (Nod only)
+KW Black Disciples Cameo Black Disciple (Black Hand only)
+CNCTW Tiberium Infusion Cameo Tiberium infusion (Nod and Marked of Kane only)",Infantería antitanque y antiaéreo económica,No,No,,,No,,,No,,Si,No,No,No,No,No,No,0,0,0,0,1,0,0,0,0,,,,,,,,,,
+confessor cabal,Nod,infanteria,400,6.0,7.0,600.0,,,,100.0,,18.0,,18.0,100.0,,,,,"18 per squad member
+100 per squad member (upgrade)",gun,,0.3,1.5,,,por_disparo,"0.3 seconds, firing duration is 0.3 seconds
+1.5 seconds, fires 5 beams for 0.8 seconds (upgrade)",325,,,,325,baja,40,,40,none,"Hallucinogenic Grenades Cameo Throws hallucinogenic grenades
+Subliminal messaging",none,Light,Ligero,25.0,50.0,100.0,100.0,100.0,100,100,No,"
+Light (25% Cannon, 50% Rocket, 100% Grenade, 100% Gun, 100% Sniper)",0.0,0.0,350.0,1.0,0:04,mano de nod," Black Disciples Cameo Black Disciple
+Charged Particle Beams Cameo Charged particle beams (T7)",Infantería de apoyo: aura de combate y granadas alucinógenas,No,No,,,No,,,No,,No,No,No,No,No,No,No,0,0,0,0,1,0,0,0,0,,,,,,,,,,
+Purifier Warmech,Nod,vehiculo,3000,1.0,,11000.0,,,,,,900.0,,900.0,2727.0,,,,,"900 (Cannon) + 50% scalar versus infantry (laser)
+960/sec (Grenade) within a radius 40 (flamethrower)
+2727/sec (Grenade) within a radius 40 (flamethrower, upgrade)",cannon,,2.3,,,,por_disparo,"2.3 seconds (laser)
+Continuous, 0.5 second delay in switching between targets (flamethrower)",375,,,,"375 (laser)
+200 (flamethrower)",lenta,50,,50,Tech Lab,"Laser +6.25% dmg / integrated flamethrower / inspiration aura/Subliminal messaging
+Clear garrisoned structure (flamethrower)","replaces Avatar/Can shoot over buildings
+Vulnerable to det-packs
+Leaves husk when destroyed",Heavy,Pesado,100.0,100.0,25.0,25.0,1.0,100,100,No,"Heavy (100% Cannon, 100% Rocket, 25% Grenade, 25% Gun, 1% Sniper)",3.0,3.0,450.0,3.0,0:22,fabrica de guerra,Purifying flame,Mech pesado incendiario con aura inspiradora (Black Hand),No,No,,,No,,,No,,No,Si,No,No,No,No,No,0,0,0,0,1,0,0,0,0,,,,,,,,,,
+Mantis,Nod,vehiculo,1200,1.0,,1875.0,,,,,,,,,,375.0,10.0,3750.0,4750.0,"Only Air attack
+375 (x10) (Rocket) within a radius 10 + 150% scalar versus aircraft
+475 (x10) (Rocket) within a radius 10 + 200% scalar versus aircraft (upgrade)",,rocket,5.1,,,,por_disparo,"
+5.1 seconds, each volley lasts 1 second",300,,,,300,alta,100,,100,Operations Center,none,none,Light,Ligero,100.0,75.0,25.0,25.0,1.0,110,150,No,"Light (100% Cannon, 75% Rocket, 25% Grenade, 25% Gun, 1% Sniper)
+110% side damage, 150% rear damage",2.0,1.0,350.0,2.0,0:12,fabrica de guerra,Tiberium core missiles,Drone antiaéreo especializado de hostigamiento,No,No,,,No,,,No,,No,No,No,No,No,No,No,0,0,0,0,1,0,0,0,0,,,,,,,,,,
+Redeemer,Nod,epico,5000,1.0,,13500.0,,,,,,800.0,3.0,2400.0,,,,,," attack
+800 (x3) (Cannon) within a radius 8 + 90% scalar versus infantry (main weapon)
+486 (Gun) (Gun turret)
+300 (x2) (Rocket) within a radius 10 (Rocket turret)
+960/sec (Grenade) within a radius 40 (Flame turret)
+750/sec (Grenade) within a radius 25 (Liquid Tiberium turret)
+Air attack
+300 (x2) (Rocket) within a radius 10 + 150% scalar versus aircraft (Rocket turret)",cannon,,3.7,,,,por_disparo,"3.7 seconds between shots (main weapon)
+0.7 seconds between shots (Gun turret)
+4.3 seconds between volleys (Rocket turret)
+Continuous, 0.5 seconds between switching targets (Flame turret)
+Continuous, 0.3 seconds between switching targets, 0.5 second pre-attack delay (Liquid Tiberium turret)",375,,,,"375 (main weapon)
+300 (Gun turret, Rocket turret, Liquid Tiberium turret)
+200 (Flame turret)",lenta,40,,40,Redeemer Engineering Facility/tech lab,"2 infantry modules / Rage Generator 60s cd 6s berserk aura/CNCKW Rage Generator Cameo Rage Generator
+Self-repair (Repair module), stacks up to 2
+Clear garrisoned structure (Flame turret, Liquid Tiberium turret)","Only one Redeemer may be deployed at a time
+Each Repair module restores 30 health per second
+Liquid Tiberium turret slows down targeted vehicles by 50%, does not affect Avatar and Purifier",NODRedeemerArmor,Epico,30.0,22.0,7.0,4.0,1.0,110,150,No,"
+NODRedeemerArmor (30% Cannon, 22% Rocket, 7% Grenade, 4% Gun, 1% Sniper)
+110% side damage, 150% rear damage",4.0,4.0,450.0,4.0,,Redeemer engineering facility,Two hardpoints for infantry upgrades,Unidad épica: mech de perturbación psíquica y asalto,No,No,,2.0,No,,,No,,No,Si,No,Si,Si,No,No,0,0,0,1,1,1,0,0,0,,,,,,,,,,
+Venom Patrol Craft,Nod,aeronave,900,1.0,,1800.0,,,,,,156.0,,156.0,,156.0,,156.0,,"156 (Gun)
+660 (Gun) (spitfire laser)
+165 (Gun) (supercharged particle beam)
+Air attack
+156 (Gun)
+660 (Gun) (spitfire laser)
+165 (Gun) (supercharged particle beam)",gun,gun,0.45,,,,por_disparo,"0.45 seconds, each burst lasts 0.4 seconds
+2.4 seconds, 0.5 seconds pre-attack delay (spitfire laser)
+0.5 seconds, 0.1 seconds pre-attack delay (supercharged particle beam)",200,,,,200,alta,180,,180,Air Tower,Signature Generator radar confusion,Detects stealth,Light,Ligero,100.0,100.0,100.0,100.0,1.0,100,100,No,"Light (100% Cannon, 100% Rocket, 100% Grenade, 100% Gun, 1% Sniper)",0.0,0.0,350.0,2.0,0:09,air tower,"Laser Capacitors Cameo Spitfire laser capacitor (Nod only)
+ Supercharged Particle Beams Cameo Supercharged particle beams (Marked of Kane only)
+ Signature Generators Cameo Signature generator",Caza de patrulla: hostigamiento y confusión de radar,Si,No,,,No,,,No,,No,No,No,No,No,No,No,0,0,0,1,0,1,0,0,0,,,,,,,,,,
+Vertigo Bomber,Nod,aeronave,1800,1.0,,3000.0,,,,,,3000.0,,3000.0,,60.0,,60.0,," ground attack
+3000 (Cannon) within a radius 40
+Air attack
+60 (Gun)",grenade,gun,0.0,,12.0,1.0,por_disparo,"12 seconds on landing pad to reload (bomb)
+0.1 seconds (machine gun)",100,,,,"100 (bomb)
+200 (machine gun)",alta,165,,165,Air Tower,Stealth / Disruption Pods $300 2min cover bubble/ Return to base,stealth,Light,Ligero,100.0,100.0,100.0,100.0,1.0,100,100,No,"Light (100% Cannon, 100% Rocket, 100% Grenade, 100% Gun, 1% Sniper)",0.0,0.0,350.0,3.0,0:18,air tower,"
+Disruption Pods Cameo Disruption pods",Bombardero furtivo de área con cobertura táctica de humo,Si,No,,,No,,,No,,No,No,No,No,No,No,No,0,0,0,1,0,1,0,0,0,,,,,,,,,,
+Buzzers,Scrin,infanteria,200,1.0,,112.0,,,,,,100.0,,100.0,,,,,,100 (Sniper) within a radius,gun,,0.1,,,,por_disparo,0.1s,30,,,,30,alta,75,,75,Portal,"Auto-guided / attach to tanks as bio-armor/
+ Combine with Vehicle Cameo Combine with vehicle
+Clear garrisoned structure","free unit / spawned/Can garrison structures but cannot attack from them
+Heals in Tiberium field",Light,Ligero,25.0,25.0,50.0,50.0,100.0,100,100,No,"Light (25% Cannon, 25% Rocket, 50% Grenade, 50% Gun, 100% Sniper)",3.0,0.0,225.0,,0:02,portal,,Enjambre antiinfantería de corto alcance / escudo orgánico de vehículos,No,No,,,No,,,No,,No,Si,Si,No,No,No,No,0,0,0,0,0,0,1,1,1,,,,,,,,,,
+Disintegrators,Scrin,infanteria,300,5.0,,350.0,,,,70.0,,90.0,,90.0,,,,,,"90 (Rocket) per squad member, 75% scalar against infantry, 200% scalar against civilian buildings
+325 (Mine) per squad member within a radius of 70 (when crushed)",grenade,,1.1,,,,suicida,1.1,170,,,,170,baja,65,92.5,"65 (Scrin, Reaper-17)
+50 (Traveler-59)
+92.5 (Traveler-59, upgrade)",Portal,Passive mine explosion when crushed by vehicle (grenade damage) — similar to Fanatics mechanic. Vehicle takes heavy damage on crush attempt. Double damage: direct attack + mine on crush.,Anti-vehicle suicide infantry. Scorpion Tank sin Dozer Blades explota al intentar aplastarlos.,Light,Ligero,25.0,25.0,75.0,75.0,100.0,100,100,No,"
+Light (25% Cannon, 25% Rocket, 75% Grenade, 75% Gun, 100% Sniper)",0.0,0.0,350.0,1.0,0:03,portal,Advanced Articulators Cameo Advanced Articulator (Traveler-59 only),Infantería suicida antitanque de corto alcance,No,No,,,No,,,No,,No,No,No,No,No,No,No,0,0,0,0,0,0,1,1,1,,,,,,,,,,
+Assimilator,Scrin,infanteria,500,1.0,,75.0,,,,,,,,,,,,,,0,,,0.0,,,,ninguno,0,0,,,,0,media,36,66.6,36/66.6(upgrade only t59),Portal,"Stealth when static / self-repair allied structures / infect enemies/Capture structures and walker husks
+Repair structures and bridges
+Stealthed while not moving or capturing a building",Heals in Tiberium field,AlienAssimilatorArmor,Infanteria,50.0,25.0,75.0,100.0,100.0,100,100,No,"AlienAssimilatorArmor (50% Cannon, 25% Rocket, 75% Grenade, 100% Gun, 100% Sniper)",0.0,0.0,100.0,1.0,0:05,portal,Advanced Articulator (Traveler-59 only),Infiltrador furtivo: reparación de estructuras y sabotaje biológico,Si,No,,,No,,,No,,No,No,Si,No,Si,No,No,0,0,0,0,0,0,1,1,1,,,,,,,,,,
+Shock Troopers,Scrin,infanteria,800,3.0,,900.0,,,,300.0,,75.0,,75.0,260.0,75.0,,260.0,,"75 (Rocket) per squad member, 200% scalar against civilian buildings
+260 (Rocket) per squad member, 200% scalar against civilian buildings (upgrade)
+Air attack
+260 (Rocket) per squad member (upgrade)",cannon,cannon,1.0,2.5,,,por_disparo,"1 second
+2.5 seconds (upgrade)",300,,,,300,media,65,120.25,"65
+120.25 (upgrade)",Stasis Chamber,Blink teleport upgrade | Daño aereo efectivo 260 (escalar vs aeronaves aplicado al base 75).,"Heals in Tiberium field
+Start with Blink Packs ability (Traveler-59 only)",Light,Ligero,5.0,25.0,100.0,100.0,100.0,100,100,No,"Light (5% Cannon, 25% Rocket, 100% Grenade, 100% Gun, 100% Sniper)",1.0,0.0,350.0,2.0,0:08,portal,"Plasma Disc Launchers Cameo Plasma Disc Launchers/ Blink Packs Cameo Blink packs (Scrin and Reaper-17 only)
+/Advanced Articulators Cameo Advanced articulators (Traveler-59 only",Infantería de asalto láser con teletransporte táctico,No,No,,,No,,,No,,No,No,Si,No,No,No,No,0,0,0,0,0,0,1,1,1,,,,,,,,,,
+Mastermine,Scrin,infanteria,2500,1.0,,1250.0,,,,,,,,,,,,,,mind control,,,20.0,,,,por_disparo,20sec,200,,,,200,alta,90,,90,"Stasis chamber
+Technology assembler"," Mind control
+CNCTW Teleport Units Cameo Teleport units","Heals in Tiberium field
+Immune to mind control
+Only one Mastermind may be trained at a time",,,,,,,,100,100,No,,,,,,,,,Unidad de control mental masivo / perturbación psíquica,No,No,,,Si,,indefinido,No,,No,No,Si,No,No,Si,No,0,0,0,0,0,0,1,0,0,,,,,,,,,,
+Gun Walker,Scrin,vehiculo,700,1.0,,2500.0,,,,,,80.0,,80.0,,80.0,,80.0,,"Ataque terrestre
+80 (cañón)
+Ataque aéreo
+80 (cañón) + 200% escalar frente a aeronaves",cannon,cannon,0.4,,,,por_disparo,"
+0.4 seconds between shots, additional 0.5 seconds every 5 shots",300,,,,300,media,75,,75,Warp Sphere,"Anti-infantry quadruped / Attenuated Forcefield upgrade/
+Cameo de descombinar con los zumbadores de CNCTW Descombinar con los Buzzers","El campo de fuerza se recarga en 105 segundos cuando está dañado o destruido
+El campo de fuerza puede absorber un EMP antes de ser destruido",Medium,Medio,100.0,75.0,25.0,,1.0,100,100,No,"Medio (100% Cañones, 75% Cohetes, 25% Granada, 25% Cañón, 1% Francotirador) (unidad)
+110% daño lateral, 150% daño trasero
+Escudo (100% Cañones, 100% Cohetes, 100% Granada, 100% Arma, 1% Francotirador) (campo de fuerza, mejora)",2.0,1.0,350.0,1.0,0:07,Warp sphere,"500 (actualización),Cameo de campos de fuerza atenuados de Campos de fuerza atenuados (solo KW, Scrin)",Walker antiinfantería con escudo de fuerza adaptativo,No,No,,,No,,,No,,No,No,No,No,No,No,No,0,0,0,0,0,0,1,0,1,,,,,,,,,,
+Seeker,Scrin,vehiculo,800,1.0,,2100.0,,,,,,75.0,5.0,375.0,750.0,75.0,5.0,375.0,750.0," attack
+75 (x5) (Rocket) within a radius 10, 200% scalar against civilian buildings, 25% scalar against infantry
+75 (x10) (Rocket) within a radius 10, 200% scalar against civilian buildings, 25% scalar against infantry (upgrade)
+Air attack
+75 (x5) (Rocket) within a radius 10
+75 (x10) (Rocket) within a radius 10 (upgrade)",rocket,rocket,0.5,1.0,,5.0,por_disparo,"0.5 seconds to fire clip of 5 shots, 1.7 seconds to reload clip
+1 second to fire clip of 10 shots, 1.7 seconds to reload clip (upgrade)",250,,,,250,alta,90,,90,Warp Sphere,"AA hovercraft / +10% dmg from heavy cannons / +100% from machine gun/Detects stealth
+CNCTW Uncombine with Buzzers Cameo Uncombine with Buzzers","vulnerability added in patch/Forcefield recharges in 105 seconds when damaged or destroyed
+Forcefield can absorbs one EMP before being destroyed",Heavy,Pesado,110.0,75.0,50.0,60.0,1.0,110,150,Si,"Heavy (110% Cannon, 75% Rocket, 50% Grenade, 60% Gun, 1% Sniper) (unit)
+110% side damage, 150% rear damage
+Shield (100% Cannon, 100% Rocket, 100% Grenade, 100% Gun, 1% Sniper) (forcefield, upgrade)",2.0,0.0,350.0,1.0,0:08,Warp sphere,"Attenuated Forcefields Cameo Attenuated Forcefields (KW, Scrin and Reaper-17 only)
+/Shard Launchers Cameo Shard launchers",Deslizador antiaéreo de intercepción rápida,No,No,,,No,,,No,,No,No,No,No,No,No,No,0,0,0,0,0,0,1,1,1,,,,,,,,,,
+Devourer Tank,Scrin,vehiculo,1600,1.0,,3200.0,,,,,,650.0,,650.0,,,,,,"650 (Cannon), 50% scalar against infantry, 200% scalar against civilian buildings
+800 (Cannon), 50% scalar against infantry, 200% scalar against civilian buildings (overcharged)",cannon,,2.75,2.0,,,por_disparo,"2.75 seconds
+2 seconds (overcharged)",340,,,,340,lenta,55,,55,Warp Sphere/refinera,"Absorb Tiberium ambient +6% dmg / base dmg +23% buffed/ Uncombine with Buzzers Cameo Uncombine with Buzzers
+/ Conversion Beam Cameo Conversion Beam",none,Heavy,Pesado,100.0,75.0,25.0,25.0,1.0,110,150,No,"Heavy (100% Cannon, 75% Rocket, 25% Grenade, 25% Gun, 1% Sniper)
+110% side damage, 150% rear damage",2.0,1.0,350.0,2.0,0:16,Warp sphere,Conversion Reserves Cameo Conversion Reserves (Reaper-17 only),Tanque de asedio absorbedor de tiberio: daño amplificado,No,No,,,No,,,No,,No,No,No,No,No,No,No,0,0,0,0,0,0,1,1,0,,,,,,,,,,
+Corrupter,Scrin,vehiculo,1000,1.0,,3000.0,,,,0.0,,300.0,,300.0,,,,,,300/sec (Grenade) within a radius 40,grenade,,,,,,continuo,continuous,150,,,,150,lenta,70,,70,nerve center,"Biological siege / heals Scrin walkers and organics/Weapon restores 150 health per second on alien units within a radius of 30
+Weapon can spawn Visceroids upon killing GDI/Nod infantry (TW only)","Weapon restores 150 health per second on alien units within a radius of 30
+Weapon can spawn Visceroids upon killing GDI/Nod infantry (TW only)",Medium,Medio,100.0,75.0,25.0,25.0,1.0,110,150,No,"Medium (100% Cannon, 75% Rocket, 25% Grenade, 25% Gun, 1% Sniper)
+110% side damage, 150% rear damage",2.0,1.0,350.0,2.0,0:10,Warp sphere,none,Plataforma de asedio biológico y sanación de walkers,No,No,,,No,,,No,,No,No,No,No,No,No,No,0,0,0,0,0,0,1,1,1,,,,,,,,,,
+Annihilator Tripod,Scrin,vehiculo,3000,1.0,,7500.0,10000.0,,,0.0,,100.0,,100.0,100.0,,,,,"Heavy (100% Cannon, 75% Rocket, 25% Grenade, 25% Gun, 1% Sniper) (unit)
+110% side damage, 150% rear damage
+Shield (100% Cannon, 100% Rocket, 100% Grenade, 100% Gun, 1% Sniper) (forcefield, upgrade)",cannon,,1.5,,,,por_disparo,1.5 seconds per laser,350,,,,350,lenta,60,,60,Tech Assembler,"Forcefield Generator / dual laser front / regrowing husk/Uncombine with Buzzers Cameo Uncombine with Buzzers
+EMP Burst","Can crush lighter vehicle and heavy infantry enemy units
+Can shoot over buildings
+Leaves husk when destroyed
+Forcefield recharges in 120 seconds when damaged or destroyed
+Forcefield can absorbs one EMP before destroyed",Heavy,Pesado,100.0,75.0,25.0,25.0,1.0,110,150,Si,"Heavy (100% Cannon, 75% Rocket, 25% Grenade, 25% Gun, 1% Sniper) (unit)
+110% side damage, 150% rear damage
+Shield (100% Cannon, 100% Rocket, 100% Grenade, 100% Gun, 1% Sniper) (forcefield, upgrade)",3.0,3.0,350.0,3.0,0:30,Warp sphere,,Walker de combate pesado con generador de escudo de fuerza,No,No,,,No,,,No,,No,No,No,No,No,No,No,0,0,0,0,0,0,1,0,1,,,,,,,,,,
+Reaper Tripod,Scrin,vehiculo,3000,1.0,,7500.0,10000.0,,,0.0,,550.0,,550.0,625.0,,,,,"550 (Cannon) per laser, 200% scalar against civilian buildings, 50% scalar against infantry
+700 (Cannon) per laser, 200% scalar against civilian buildings, 50% scalar against infantry (overcharged)
+625 (Cannon) per laser, 200% scalar against civilian buildings, 50% scalar against infantry (overcharged, upgrade)",cannon,,1.5,1.75,,,por_disparo,"1.5 seconds per laser
+1.75 seconds per laser (overcharged)",350,,,,350,lenta,60,,60,Tech Assembler,"Higher Tiberium absorption than base / superior vs armored/EMP Burst
+/Conversion Beam Cameo Conversion Beam
+/Uncombine with Buzzers Cameo Uncombine with Buzzers","replaces Annihilator/Can crush lighter vehicle and heavy infantry enemy units
+Can shoot over buildings
+Leaves husk when destroyed
+Forcefield recharges in 120 seconds when damaged or destroyed
+Forcefield can absorbs one EMP before destroyed",Heavy,Pesado,100.0,75.0,25.0,25.0,1.0,110,150,Si,"Heavy (100% Cannon, 75% Rocket, 25% Grenade, 25% Gun, 1% Sniper) (unit)
+110% side damage, 150% rear damage
+Shield (100% Cannon, 100% Rocket, 100% Grenade, 100% Gun, 1% Sniper) (forcefield, upgrade)",3.0,3.0,350.0,3.0,0:30,Warp sphere,"Forcefield Generators Cameo Forcefield generators
+/Conversion Reserves Cameo Conversion Reserves",Walker de asalto absorbedor de tiberio (Reaper-17),No,No,,,No,,,No,,No,No,No,No,No,No,No,0,0,0,0,0,0,0,1,0,,,,,,,,,,
+Shard Walker,Scrin,vehiculo,800,1.0,,2500.0,3000.0,,,0.0,,120.0,,120.0,160.0,120.0,,120.0,160.0,"Ground attack
+120 (Gun)
+160 (Gun) (upgrade)
+Air attack
+120 (Gun) with 200% scalar against aircraft
+160 (Gun) with 200% scalar against aircraft (upgrade)",cannon,cannon,0.4,,,,por_disparo,"
+0.4 seconds between shots, additional 0.5 seconds every 5 shots",300,,,,300,media,75,,75,Warp Sphere,"Crystal spike penetration vs heavy infantry/
+ Uncombine with Buzzers","replaces Gun Walker/Forcefield recharges in 105 seconds when damaged or destroyed
+Forcefield can absorbs one EMP before destroyed",Light,Ligero,100.0,75.0,25.0,25.0,1.0,110,150,Si,"Light (100% Cannon, 75% Rocket, 25% Grenade, 25% Gun, 1% Sniper) (unit)
+110% side damage, 150% rear damage
+Shield (100% Cannon, 100% Rocket, 100% Grenade, 100% Gun, 1% Sniper) (forcefield, upgrade)",2.0,1.0,350.0,1.0,0:08,Warp sphere,"Attenuated Forcefields
+/ Blue Shards Cameo Blue shards",Walker antiinfantería pesada con espigas de cristal (Reaper-17),No,No,,,No,,,No,,No,No,No,No,No,No,No,0,0,0,0,0,0,0,1,0,,,,,,,,,,
+Stormrider,Scrin,aeronave,1500,1.0,,2800.0,,,,0.0,,100.0,4.0,400.0,,100.0,4.0,400.0,,"Ground attack
+100 (x4) (Rocket), 75% scalar against APCs, Pitbulls, Stealth Tanks, Attack Bikes, Gun Walkers, and Seekers
+Air attack
+100 (Rocket)",rocket,rocket,0.4,,,,por_disparo,"0.4 seconds, additional 0.75 seconds every 4 shots",350,,,,350,alta,175,,175,Gravity Stabilizer,Intercept / patrol,stats to fill from game,Medium,Medio,100.0,100.0,100.0,100.0,1.0,100,100,No,"
+Medium (100% Cannon, 100% Rocket, 100% Grenade, 100% Gun, 1% Sniper)",0.0,0.0,350.0,2.0,0:15,Gravity stabilizer,none,Aeronave interceptora de patrulla rápida,No,No,,,No,,,No,,No,No,No,No,No,No,No,0,0,0,0,0,0,1,1,1,,,,,,,,,,
+Devastator Warship,Scrin,aeronave,2400,1.0,,6250.0,,,,,,500.0,7.0,3500.0,,,,,,500 (x7) (Grenade) within a radius 20,grenade,,4.45,,,,por_disparo,"
+4.45 seconds",625,,,,625,media,60,78.0,"60
+78 (upgrade)","
+Technology assembler",Crystallization domes / +14% range / grenade archetype no LoS needed/,"Buffed upon entering an ion storm
+Forcefield recharges in 120 seconds when damaged or destroyed
+Forcefield can absorbs one EMP before destroyed",Heavy,Pesado,100.0,100.0,100.0,100.0,1.0,100,100,Si,"Heavy (100% Cannon, 100% Rocket, 100% Grenade, 100% Gun, 1% Sniper) (unit)
+Shield (100% Cannon, 100% Rocket, 100% Grenade, 100% Gun, 1% Sniper) (forcefield, upgrade)",0.0,0.0,630.0,3.0,0:24,Gravity stabilizer,"CNCTW Forcefield Generators Cameo Forcefield generators (Scrin only)
+CNCKW Traveler Engines Cameo Traveler Engines (Traveler-59 only)",Nave de bombardeo pesado de área sin línea de visión,No,No,,,No,,,No,,No,No,No,No,No,No,No,0,0,0,0,0,0,1,0,1,,,,,,,,,,
+Planetary Assault Carrier,Scrin,aeronave,3000,9.0,,14400.0,16900.0,,,10000.0,,55.0,8.0,440.0,,55.0,8.0,440.0,,200storm/8x invade fighters:55 air and ground,rocket,rocket,0.1,,2.0,8.0,por_disparo,"storm 2sec/fighters:0,1 segundos",125,,,,125storm/400 fighters(before fighters can launch)/150 desde los fighters,lenta,40,52.0,"40
+52 (upgrade)","Gravity Stabilizer/
+Signal transmitter","Ionic Storm: +25% dmg / +25% dmg reduction / 5% HP regen/s allies / 200 AoE lightning/CNCTW Ion Storm Cameo Ion storm
+Detects stealth/fighters Buffed upon entering an ion storm",Fighters atacan tierra y aire. Pueden ser destruidos — regeneración ~60s. Sin fighters solo queda la Tormenta Iónica (daño modesto). Counter: torretas AA matan fighters dejando la nave indefensa. | HP: 10000 (nave) + 550x8 (por fighter),Heavy,Pesado,100.0,100.0,100.0,100.0,1.0,100,100,Si,"Heavy (100% Cannon, 100% Rocket, 100% Grenade, 100% Gun, 1% Sniper) (unit)
+Shield (100% Cannon, 100% Rocket, 100% Grenade, 100% Gun, 1% Sniper) (forcefield, upgrade)/fighters:Light (100% Cannon, 100% Rocket, 100% Grenade, 100% Gun, 1% Sniper)",0.0,0.0,350.0,4.0,0:30,Gravity stabilizer,"
+CNCTW Forcefield Generators Cameo Forcefield generators (Scrin only)
+CNCKW Traveler Engines Cameo Traveler Engines (Traveler-59 only)",Nave capital: portafighters con tormenta iónica de apoyo,No,No,,,No,,,No,,No,No,No,No,No,No,No,0,0,0,0,0,0,1,0,1,,,,,,,,,,
+Mothership,Scrin,aeronave,5000,1.0,,30000.0,,,,30000.0,,40000.0,,40000.0,,,,,,"40000 (Cannon) within a radius 100 (Mothership HP is more than 22500)
+30000 (Cannon) within a radius 75 (Mothership HP is 15000~22500)
+20000 (Cannon) within a radius 50 (Mothership HP is 7500~15000)
+10000 (Cannon) within a radius 25 (Mothership HP is less than 7500)",cannon,,9.4,,,,por_disparo,"5.4 seconds to charge, 4 seconds to fire",5,,,,5,muy_lenta,20,,20,Signal Transmitter,Catalyst Cannon chain destruction vs structures/Chain reaction,Only one Mothership may be deployed at a time | Invocada via Signal Transmitter (Support Power). Cooldown 2:30 min entre usos.,Heavy,Pesado,100.0,100.0,100.0,100.0,1.0,100,100,Si,"Heavy (100% Cannon, 100% Rocket, 100% Grenade, 100% Gun, 1% Sniper) (unit)
+Shield (100% Cannon, 100% Rocket, 100% Grenade, 100% Gun, 1% Sniper) (forcefield)",0.0,0.0,350.0,4.0,2:30,signal trasmitter,none,Unidad épica: cañón catalizador de destrucción en cadena,No,No,,,No,,,No,,No,No,No,Si,No,No,No,0,0,0,0,0,0,1,1,1,,,,,,,,,,
+Ravager,Scrin,infanteria,1200,3.0,,900.0,,,,300.0,,100.0,3.0,300.0,540.0,,,,,"100 (x3) (Gun) per squad member + 225% scalar vs. vehicles, + 75% scalar vs. structures
+180 (x3) (Gun) per squad member + 225% scalar vs. vehicles, + 75% scalar vs. structures (upgrade)",gun,,0.7,,,,por_disparo,"0.7 seconds pre-attack delay, 0.6 seconds to fire a clip, 1.3 seconds to reload clip",250,,,,250,alta,75,138.75,"75
+138.75 (upgrade)","Stasis chamber
+Nerve center",Tiberium Agitation,Can heal in Tiberium field,Light,Ligero,20.0,20.0,100.0,50.0,90.0,100,100,No,"Light (20% Cannon, 20% Rocket, 100% Grenade, 50% Gun, 90% Sniper)",1.0,0.0,300.0,2.0,0:12,portal," Blue Shards Cameo Blue Shards (Reaper-17 only)
+ Advanced Articulators Cameo Advanced Articulator (Traveler-59 only)",Infantería de hostigamiento a distancia media,No,No,,,No,,,No,,No,No,Si,No,No,No,No,0,0,0,0,0,0,1,1,1,,,,,,,,,,
+Cultist,Scrin,infanteria,1000,5.0,,1250.0,,,,250.0,,,,,,,,,,mind control,,,20.0,,,,por_disparo,20sec,195,,,,195,media,45,83.25,"45
+83.25 (upgrade)",Portal,Mind control / -33% reload penalty / -20% stamina / +12.5% speed,"replaces Disintegrators/Heals in Tiberium field
+Immune to mind control",Traveler59CultistArmor,Infanteria,20.0,20.0,100.0,50.0,90.0,100,100,No,"Traveler59CultistArmor (20% Cannon, 20% Rocket, 100% Grenade, 50% Gun, 90% Sniper)",0.0,0.0,350.0,2.0,0:10,portal,"Advanced articulators
+",Infantería de control mental de unidades enemigas,No,No,,,No,,,No,,No,No,Si,No,No,Si,No,0,0,0,0,0,0,0,0,1,,,,,,,,,,
+Prodigy,Scrin,infanteria,2500,1.0,,1250.0,,,,,,,,,,,,,,mind control,,,20.0,,,,por_disparo,20sec,200,,,,200,alta,90,,90,Stasis Chamber/Technology assembler,"Blink Pack / multi-unit mind control / radar evasion/CNCTW Teleport Units Cameo Teleport units
+CNCTW Mind Control Cameo Mind control
+CNCKW Area of Effect Mind Control Cameo Area Mind Control
+CNCTW Blink Packs Cameo Blink packs","Can heal in Tiberium field
+Can't affected by mind control
+Only one Prodigy may be trained at a time",AlienMastermindArmor,Infanteria,5.0,25.0,75.0,100.0,100.0,100,100,No,"
+AlienMastermindArmor (5% Cannon, 25% Rocket, 75% Grenade, 100% Gun, 100% Sniper)",3.0,0.0,250.0,3.0,0:25,portal,none,Comandante mental furtivo: control masivo e infiltración,No,No,,,Si,,indefinido,No,,No,No,Si,No,No,Si,No,0,0,0,0,0,0,0,0,1,,,,,,,,,,
+Eradicator Hexapod,Scrin,epico,5000,1.0,,15000.0,,,,,,500.0,7.0,3500.0,,,,,," attack
+500 (x7) (Cannon) within a radius 20, 200% scalar against infantry (main weapon)
+240 (Rocket) per turret, 75% scalar against infantry, 200% scalar against civilian buildings (Laser turret)
+150 (x3) (Gun) per turret, 225% scalar against vehicles, 75% scalar against structures (Shard turret)
+380 (Rocket) per turret, 200% scalar against civilian buildings (AA Disc turret)
+Air attack
+380 (Rocket) per turret (AA Disc turret)",cannon,,2.25,,,,por_disparo,"2.25 seconds per clip (main weapon)
+1 seconds between shots, additional 0.7 seconds clip reload time every 5 shots (Laser turret)
+0.7 seconds pre-attack delay, 0.2 seconds to fire each shot, additional 1.3 seconds reload time every 3 shots (Shard turret)
+2.5 seconds between volleys (AA Disc turret)",300,,,,"300 (main weapon, AA Disc turret)
+200 (Laser turret)
+260 (Shard turret)",lenta,40,,40,Warp Chasm,"Parasitic recycling destroyed units to credits / Mastermind garrison psychic paralysis/Lifeform Recycling System
+Self-repair (Repair module), stacks up to 3
+Eradicator Teleportation (Teleportation module)","Transport slots
+3/Only one Eradicator Hexapod may be deployed at a time
+Can crush any vehicle and heavy infantry enemy units
+Each infantry squad added provides two of its respective weapon upgrades to the Hexapod (one on each leg)
+Each Repair module restores 30 health per second | Ataque aéreo depende de guarnición en slots (ej: Shock Troopers). No tiene AA intrínseco.",Heavy,Pesado,33.0,25.0,8.0,12.0,1.0,100,100,No,"Heavy (33% Cannon, 25% Rocket, 8% Grenade, 12% Gun, 1% Sniper)",4.0,4.0,450.0,4.0,0:50,"
+Warp chasm",none,Unidad épica: walker parasitario reciclador de unidades,No,No,,3.0,No,,,No,,No,Si,No,Si,Si,No,No,0,0,0,0,0,0,1,1,1,,,,,,,,,,
+Mechapede,Scrin,vehiculo,1400,,,10400.0,,,,,,18.0,40.0,720.0,,18.0,40.0,720.0,,,rocket,rocket,2.2,,,,por_disparo,,325,,,,,,110,,,Technology Assembler,Detecta sigilo | Genera segmentos (Disc/Toxin/Disintegrator/Shard) | Cura unidades alien (Toxin),"Unidad modular: cabeza + hasta 8 segmentos (1000 HP c/u, $100 c/u). Si se destruye la cabeza, mueren todos los segmentos; si se destruye un segmento, mueren los que le siguen. PERFIL PRINCIPAL = Full Disc (lanzadiscos, anti-aereo +400% scalar). PERFIL SECUNDARIO = Full Toxin (112.5/s grenade continuo rango 150, rompe-edificios, cura aliens 37.5 HP/s radio 15). Otros segmentos: Disintegrator (70 cannon +75% vs inf/estructuras, rango 175), Shard (75x3 gun radio 10, +225% vs vehiculos, rango 325).",,Medium,100.0,75.0,25.0,25.0,1.0,110,150,,,,,350.0,3.0,0:14,,,Asalto modular versatil,,Si,,,,,,,,,,,,,,,0,0,0,0,0,0,1,1,1,Si,8.0,1000.0,112.5,grenade,continuo,150.0,37.5,3.0,14.0

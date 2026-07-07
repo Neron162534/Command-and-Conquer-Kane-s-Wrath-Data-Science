@@ -1,0 +1,187 @@
+nombre,faccion,costo,hp_base,armadura_tipo,tiempo_construccion_s,energia,prerequisito,habilidades,notas,mejora,tiempo_mejora,costo_mejora,prerequisito_mejora,tier,desbloquea_estructuras_unidades,desbloquea_poder_apoyo,GDI_Base,Steel_Talons,ZOCOM,Nod_Base,Black_Hand,Marked_of_Kane,Scrin_Base,Reaper_17,Traveler_59
+Construction Yard,GDI,3500,20000,"Heavy (75% Cannon, 50% Rocket, 100% Grenade, 25% Gun, 1% Sniper)",0,10,none,Base core / MCV repack / passive radar,heavily armored,,,,,,,,1,1,1,0,0,0,0,0,0
+Power Plant,GDI,700,4000,"Ligero (75% Cañones, 50% Cohetes, 100% Granadas, 25% gun, 1% Francotirador)
+",7,20,none,Energy source fast deploy,20+ power to the power plant in which it is researched; not a global upgrade,(+20 ),5.0,300.0,command post,,,,1,1,1,0,0,0,0,0,0
+Tiberium Refinery,GDI,3000,10000,"Medium (75% Cañones, 50% Cohetes, 100% Granadas, 25% gun, 1% Francotirador)",30,-15,Power Plant,Primary economy,1:1 parity with Power Plant needed early,,,,,,,,1,1,1,0,0,0,0,0,0
+Barracks,GDI,500,3000,"Light (100% Cannon, 50% Rocket, 100% Grenade, 25% Gun, 1% Sniper)",5,-5,Power Plant,Infantry production / neutral capture,first 60s key,,,,,1.0,,,1,1,1,0,0,0,0,0,0
+War Factory,GDI,2000,10000,"Heavy (75% Cannon, 50% Rocket, 100% Grenade, 25% Gun, 1% Sniper)",20,-7,Refinery,Tier 2 vehicles / repair radius nearby,,,,,,,,,1,1,1,0,0,0,0,0,0
+Command Post,GDI,1500,5000,"Ligero (75% Cañones, 50% Cohetes, 100% Granadas, 25% Cañón, 1% Francotirador)",15,-10,War Factory,Radar scan / support powers / unlocks Tier 2.5 (Shatterer),,"-Hardpoints(Global Defense Initiative and CNCKW Steel Talons Logo Steel Talons only)Orcas and Firehawks carry 50% more ordnance when equipped with additional hardpoints.
+This upgrade costs $2500 and takes 1:00 to research/	
+-Ceramic Armor (ZOCOM Zone Operations Command only)
+Orcas, Hammerheads, and Firehawks gain a significant degree of protection when protected by ceramic armor.
+This upgrade costs $1000 and takes 0:30 to research./-Stratofighter Upgrade:Stratofighter Boosters provide Firehawks with the ability to quickly accelerate into the stratosphere and fly almost instantaneously to any location.
+This upgrade costs $1000 and takes 0:30 to research.",,,,,"Estructuras
+Batería AA
+Aeródromo
+Centro tecnológico
+Unidades
+
+Escuadrón de granaderos
+Rig
+Resortera (KW)
+Shatterer (solo KW, GDI)
+Zone Shatterer (solo KW, ZOCOM)","Escaneo de radar
+Campo de repulsión sónica (KW)",1,1,1,0,0,0,0,0,0
+Airfield,GDI,1000,4000,"Ligero (100% Cañones, 50% Cohetes, 100% Granadas, 25% Cañón, 1% Francotirador)",10,-5,Command Post,4 landing pads for fast aircraft recharge//repair aeronaves en un radio cercano,,,,,,,Aeródromo de apoyo de combate/fabrica de aviones,"CNCTW Orca Strike Cameo	
+Orca Strike
+Three fast-moving Orca craft fly in to pummel a target with explosive ordnance from the skies. The Orca Strike fires 2 missiles per aircraft for a total of 6 missiles.
+This power costs $500 and has a cooldown of 1:30.
+CNCTW Bloodhounds Cameo	
+Bloodhounds (CNC3 GDI logo Global Defense Initiative and CNCKW ZOCOM Logo Zone Operations Command only)
+Calls in two veteran APCs and two veteran Pitbulls, deployed from V-35 Ox Transports.
+This power costs $3000 and has a cooldown of 3:00.
+CNCKW Bloodhounds Cameo	
+Bloodhounds (CNCKW Steel Talons Logo Steel Talons only)
+Calls in two veteran Wolverines and two veteran Pitbulls, deployed from V-35 Ox Transports.
+This power costs $3000 and has a cooldown of 3:00.",1,1,1,0,0,0,0,0,0
+Armoury,GDI,1000,3000,"Medium (100% Cannon, 50% Rocket, 100% Grenade, 25% Gun, 1% Sniper)",10,-5,Barracks,Biological upgrades / passive heal wounded infantry,,"
+CNCKW EMP Grenades Cameo EMP grenades
+CNCTW Composite Armor Cameo Composite Armor (GDI only)
+CNCTW Tiberium Field suits cameo Tiberium Field Suits (ZOCOM only)
+CNCTW Power Packs Cameo Power Packs",,,,,"Sniper team
+GDI commando (with Tech center)",GDI Airborne,1,1,1,0,0,0,0,0,0
+Tech Center,GDI,4000,10000,"Light (75% Cannon, 50% Rocket, 100% Grenade, 25% Gun, 1% Sniper)",40,-15,Command Post,"Tier 3 hub: Mammoth Tank / Juggernaut/CNCTW Sharpshooter Team Cameo Sharpshooter team (GDI and ZOCOM only)
+CNCKW Railgun Accelerators Cameo Railgun Accelerators (Steel Talons only)",requires stable economy,"
+CNCTW Stratofighter Boosters Cameo Stratofighter Boosters (TW only)
+CNCTW Sensor Pods Cameo Sensor pod (TW only)
+CNCTW Mortars Cameo Mortar
+CNCTW Railguns Cameo Railgun (GDI and Steel Talons only)
+CNCKW Adaptive Armor Cameo Adaptive armor (Steel Talons only)
+CNCKW Tungsten Shells Cameo Tungsten shells (KW only)",,,,,"Structures
+Space command uplink
+Ion cannon control center
+Sonic emitter
+Reclamator hub (KW only)
+Units
+
+Zone troopers (GDI only)
+Zone raiders (ZOCOM only)
+GDI commando (with Armory, GDI and ZOCOM only)
+Mammoth tank
+Juggernaut (GDI only)
+Behemoth (Steel Talons only)
+Firehawk
+MARV (KW only)",,1,1,1,0,0,0,0,0,0
+Space Command Uplink,GDI,3000,3000,"Light (75% Cannon, 50% Rocket, 100% Grenade, 25% Gun, 1% Sniper)",30,-10,Tech Center,Super weapons / orbital powers / Zone Trooper drop pods,,,,,,,,"CNCTW Shockwave Artillery Cameo Shockwave Artillery
+CNCKW Supersonic Air Attack Cameo Supersonic air strike (Kane's Wrath)
+CNCKW Orbital Strike Cameo Orbital Strike (Kane's Wrath)
+CNCTW Zone Trooper Drops Cameo Zone Trooper Drop Pods (GDI)
+CNCKW Zone Raider Drop Pod Cameo Zone Raider Drop Pods (ZOCOM)",1,1,1,0,0,0,0,0,0
+Reclamator Hub,GDI,3000,10000,"Medium-Heavy (75% Cannon, 50% Rocket, 100% Grenade, 25% Gun, 1% Sniper)",30,-10,Tech Center,MARV construction facility,Kane's Wrath exclusive/Only one Reclamator Hub may be built at a time,,,,,4.0,"All GDI ground vehicles
+MARV",,1,1,1,0,0,0,0,0,0
+Construction Yard,Nod,3500,20000,"Heavy (75% Cannon, 50% Rocket, 100% Grenade, 25% Gun, 1% Sniper)",0,10,none,Tech hub / primary radar,heavily armored,,,,,,,,0,0,0,1,1,1,0,0,0
+Power Plant,Nod,500,4000,"ligero (75% Cannon, 50% Rocket, 100% Grenade, 25% Gun, 1% Sniper)
+Production",5,15,none,Fast scale / Liquid Tiberium Core upgrade $500 → +45,base +15; upgrade to +45,(+30),5.0,500.0,Operations Center,,,,0,0,0,1,1,1,0,0,0
+Tiberium Refinery,Nod,3000,10000,,30,-15,Power Plant,Economy / harvester has permanent stealth generator,Comes with a free harvester,,,,,,,,0,0,0,1,1,1,0,0,0
+Hand of Nod,Nod,500,2500,"Light (75% Cannon, 50% Rocket, 100% Grenade, 25% Gun, 1% Sniper)",5,-5,Power Plant,Infantry factory / early sabotage swarms,"When sold or destroyed, the Hand of Nod jettisons a spherical projectile that can inflict crushing damage",,,,,,"Secret shrine
+Laser turret",,0,0,0,1,1,1,0,0,0
+War Factory,Nod,2000,10000,"Medium (75% Cannon, 50% Rocket, 100% Grenade, 25% Gun, 1% Sniper)",20,-5,Refinery,Light armor assembly / autonomous repair drones,Repairs vehicles,,,,,,,,0,0,0,1,1,1,0,0,0
+Operations Center,Nod,1500,5000,"Light (75% Cannon, 50% Rocket, 100% Grenade, 25% Gun, 1% Sniper)",15,-10,War Factory,Intel hub / Stealth Field $3000 / Missile Jammer $300 / Decoy Army $500,,"CNCKW Quad Turrets Cameo Quad turrets (KW)
+CNCTW Dozer Blades Cameo Dozer blades (KW)
+CNCTW Liquid Tiberium Core Cameo Liquid Tiberium core at Power Plant (KW)",,,,,"Allows
+Structures
+SAM turret
+Air tower
+Tech lab
+Units
+
+Beam cannon (KW)
+Black Hand (Nod and Black Hand only)
+Tiberium trooper (KW, Marked of Kane only)
+Fanatics
+Flame Tank (Nod and Black Hand only)
+Mantis (KW, Black Hand only)
+Reckoner (KW)","CNCKW Laser Fencing Cameo Laser fencing (KW)
+CNCTW Decoy Army Cameo Decoy army
+CNCTW Cloaking Field Cameo Cloaking field (Nod and Marked of Kane only)
+CNCKW Power Signature Scan Cameo Power signature scan (KW, Black Hand only)
+CNCTW Radar Jamming Missile Cameo Radar jamming missile",0,0,0,1,1,1,0,0,0
+Secret Shrine,Nod,1500,3000,"Light (75% Cannon, 50% Rocket, 100% Grenade, 25% Gun, 1% Sniper)",15,-8,Hand of Nod,Elite cyborg devotion / Shadow Strike Team $2000 airdrop,,"CNCTW Tiberium Infusion Cameo Tiberium infusion (Nod and Marked of Kane only)
+CNCTW Confessor Upgrd Cameo Confessors (Nod only)
+KW Black Disciples Cameo Black Disciple (Black Hand only)
+CNCKW Purifying Flame Cameo Purifying flame (Black Hand only)
+CNCKW Cybernetic Legs Cameo Cybernetic legs (Marked of Kane only)",,,,,"Shadow team (Nod and Marked of Kane only)
+Nod commando (with Tech lab)","
+CNCTW Shadow Strike Team Cameo Shadow strike team (Nod and Marked of Kane only)",0,0,0,1,1,1,0,0,0
+Air Tower,Nod,1000,3000,"Light (75% Cannon, 50% Rocket, 100% Grenade, 25% Gun, 1% Sniper)",10,-5,Operations Center,Air logistics / Mine Drop $1500 (21 mines via Armageddon),,"CNCTW Signature Generators Cameo	
+Signature Generator//CNCKW Disruption Pods Cameo	
+Disruption Pods (Kane's Wrath only)",,,,,,"CNCTW Mine Drop Cameo        
+Mine Drop (CNC3 Nod Logo Brotherhood of Nod only)///CNCKW Magnetic Mine Drop Cameo        
+Magnetic Mine Drop (CNCKW Marked of Kane logo Marked of Kane only)",0,0,0,1,0,1,0,0,0
+Tech Lab,Nod,4000,10000,"Medium (75% Cannon, 50% Rocket, 100% Grenade, 25% Gun, 1% Sniper)",40,-15,Operations Center,Tier 3 / cybernetic platforms / Redemption $750,,"
+CNCTW Laser Capacitors Cameo Laser Capacitors (Nod only)
+CNCKW Charged Particle Beams Cameo Charged particle beams (Black Hand only)
+CNCKW Supercharged Particle Beams Cameo Supercharged particle beams (Marked of Kane only)
+CNCKW Tiberium Core Missiles Cameo Tiberium core missiles
+CNCTW EMP Coils Cameo EMP Coil",,,,,"Allows
+Structures
+Tiberium chemical plant
+Temple of Nod
+Obelisk of Light
+Redeemer engineering facility (KW)
+Units
+
+Nod commando (with Secret shrine)
+Beam cannon (TW)
+Specter (KW)
+Stealth tank (Nod and Marked of Kane only)
+Avatar warmech (Nod and Marked of Kane only)
+Purifier warmech (Black Hand only)
+Vertigo bomber
+Redeemer (KW)","CNCKW Redemption Cameo Redemption (Nod only)
+CNCKW Decoy Temple Cameo Decoy Temple of Nod (Black Hand only)",0,0,0,1,1,1,0,0,0
+Tiberium Chemical Plant,Nod,3000,3000,"Medium (75% Cannon, 50% Rocket, 100% Grenade, 25% Gun, 1% Sniper)",30,-15,Tech Lab,WMD powers: Seed Tiberium $500 / Catalyst Missile $2000 / Vapour Bomb $3500,,,,,,,,"
+CNCTW Catalyst Missile Cameo Catalyst missile
+CNCKW Tiberium Vein Detonation Cameo Tiberium vein detonation
+CNCTW Tiberium Vapor Bomb Cameo Tiberium vapor bomb
+CNCTW Seed Tiberium Cameo Seed Tiberium",0,0,0,1,1,1,0,0,0
+Redeemer Engineering Facility,Nod,3000,10000,"Medium-Heavy (75% Cannon, 50% Rocket, 100% Grenade, 25% Gun, 1% Sniper)",30,-10,Tech Lab,Redeemer epic unit construction / 1 per player max/repair vehicles,Only one Redeemer engineering facility may be built at a time,,,,,,"All Nod ground vehicles
+Redeemer",,0,0,0,1,1,1,0,0,0
+Drone Platform,Scrin,3500,20000,"Heavy (75% Cannon, 50% Rocket, 100% Grenade, 25% Gun, 1% Sniper)",0,10,none,MCV equivalent / orbital relocation,,,,,,,,,0,0,0,0,0,0,1,1,1
+Reactor,Scrin,600,4000,,6,20,none,Energy / Fusion Core $400 upgrade → +40,base +20; upgrade +40,(+20),10.0,400.0,nerve center,,,,0,0,0,0,0,0,1,1,1
+Extractor,Scrin,3000,10000,"Medium (75% Cannon, 50% Rocket, 100% Grenade, 25% Gun, 1% Sniper)",30,-15,Reactor,Economy / default harvester included / requires Tiberium epicenter,"Comes with a free Harvester (Scrin/Traveler-59) or Shielded harvester (Reaper-17)
+Allows for infinite storage of funds",,,,,,,,0,0,0,0,0,0,1,1,1
+Portal,Scrin,600,3000,"Light (75% Cannon, 50% Rocket, 100% Grenade, 25% Gun, 1% Sniper)",6,-5,Reactor,Light infantry and absorption squads invocation,,,,,,,"Stasis Chamber
+Photon Cannon",,0,0,0,0,0,0,1,1,1
+Warp Sphere,Scrin,2000,10000,"Medium (75% Cannon, 50% Rocket, 100% Grenade, 25% Gun, 1% Sniper)",20,-6,Extractor,Heavy armor transposition / organic repair drones,"Repairs vehicles
+CNCTW Reconstruction Drones Cameo Reconstruction Drones",,,,,,,,0,0,0,0,0,0,1,1,1
+Nerve Center,Scrin,1500,5000,"Light (75% Cannon, 50% Rocket, 100% Grenade, 25% Gun, 1% Sniper)",15,-8,Extractor,Tiberium Vibration Scan / Lightning Spike / attenuated shields for small units,,CNCKW Attenuated Forcefields Cameo Attenuated Forcefields (Scrin and Reaper-17 only),,,,,"Allows:
+Structures
+Gravity Stabilizer
+Plasma Missile Battery
+Technology Assembler
+Units
+
+Shock trooper (with Stasis chamber)
+Ravager (with Stasis chamber, KW only)
+Cultists (with Stasis chamber, Traveler-59 only)
+Corrupter
+Devourer Tank (Scrin and Reaper-17 only)","CNCKW Ichor Seed Cameo Ichor Seed
+CNCTW Lightning Spike Power Cameo Lightning Spike
+CNCKW Infestation Cameo Infestation
+CNCTW Tiberium Vibration Scan Cameo Tiberium Vibration Scan
+CNCTW The Swarm Cameo The Swarm",0,0,0,0,0,0,1,1,1
+Gravity Stabilizer,Scrin,1000,6000,"Light (75% Cannon, 50% Rocket, 100% Grenade, 25% Gun, 1% Sniper)",10,-7,Nerve Center,Sync for air cruisers / 4 rest platforms for repair,,,,,,,,,0,0,0,0,0,0,1,1,1
+Stasis Chamber,Scrin,1200,3000,"Light (75% Cannon, 50% Rocket, 100% Grenade, 25% Gun, 1% Sniper)",12,-8,Portal,Advanced alien military / Stasis Shield: temp immobilize+invulnerable in radius,,"CNCTW Plasma Disc Launchers Cameo Plasma Disc Launchers
+CNCTW Blink Packs Cameo Blink Packs (except Traveler-59)
+CNCKW Advanced Articulators Cameo Advanced Articulators (Traveler-59)",,,,,"Ravager (with Nerve Center)
+Shock Trooper
+Mastermind/Prodigy (with Technology Assembler)","
+CNCTW Stasis Shield Cameo Stasis Shield (except Traveler-59)",0,0,0,0,0,0,1,1,1
+Tech Assembler,Scrin,4000,3000,"Light (75% Cannon, 50% Rocket, 100% Grenade, 25% Gun, 1% Sniper)",40,-10,Nerve Center,Tier 3: plasma→Tiberium solid weapons / EMP-immune forcefields,,"CNCTW Plasma Disc Launchers Cameo Plasma Disc Launchers
+CNCTW Blink Packs Cameo Blink Packs (except Traveler-59)
+CNCKW Advanced Articulators Cameo Advanced Articulators (Traveler-59)",,,,,"Allows
+Ravager (with Nerve Center)
+Shock Trooper
+Mastermind/Prodigy (with Technology Assembler)","
+CNCTW Stasis Shield Cameo Stasis Shield (except Traveler-59)",0,0,0,0,0,0,1,1,1
+Signal Transmitter,Scrin,3000,3000,"Medium (75% Cannon, 50% Rocket, 100% Grenade, 25% Gun, 1% Sniper)",30,-10,Tech Assembler,Wormhole $2000 teleport / Mothership summon,,,,,,,"
+Planetary Assault Carrier","
+CNCKW Overlord's Wrath Overlord's Wrath
+CNCTW Wormhole Cameo Wormhole
+CNCTW Mothership Power Cameo Mothership",0,0,0,0,0,0,1,1,1
+Warp Chasm,Scrin,3000,10000,"Heavy (75% Cannon, 50% Rocket, 100% Grenade, 25% Gun, 1% Sniper)",30,-10,Tech Assembler,Eradicator Hexapod portal,,,,,,,Eradicator hexapod,,0,0,0,0,0,0,1,1,1
+Crane,GDI,1500,3000,"GDICraneArmor/NODCraneArmor (75% Cannon, 50% Rocket, 100% Grenade, 25% Gun, 1% Sniper)",15,-10,mcv,Extra build queue / no superweapons or heavy defenses,no pueden generar torretas ni otras gruas,,,,,,"todas menos las mencionadas en notas
+",,1,1,1,0,0,0,0,0,0
+Foundry,Scrin,1500,3000,"GDICraneArmor/NODCraneArmor (75% Cannon, 50% Rocket, 100% Grenade, 25% Gun, 1% Sniper)",15,-10,mcv,Extra build queue / no superweapons or heavy defenses,no pueden generar torretas ni otras gruas,,,,,,todas menos las mencionadas en notas,,0,0,0,0,0,0,1,1,1
+Crane,Nod,1500,3000,"Light (75% Cannon, 50% Rocket, 100% Grenade, 25% Gun, 1% Sniper)",15,-10,mcv,Extra build queue / no superweapons or heavy defenses,no pueden generar torretas ni otras gruas,,,,,,todas menos las mencionadas en notas,,0,0,0,1,1,1,0,0,0
